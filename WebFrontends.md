@@ -24,3 +24,4 @@
  * [http://pypi.python.org/pypi/django-powerdns-manager]
  * [https://github.com/averna-syd/PowerdnsTango]
  * [https://code.google.com/p/pdnsops/]
+ * [https://github.com/atomia/atomiadns/tree/develop/webapp]
