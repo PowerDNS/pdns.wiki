@@ -10,7 +10,7 @@
  * [http://sourceforge.net/projects/phpdnsadmin/]
  * [http://sourceforge.net/projects/powerdnsadmin/]
  * [http://sourceforge.net/projects/zoneadmin/]
- * [http://tupa-dns.org/]
+ * [http://tupa-dns.org/] Monday 03. of April 2006 last news update
  * [http://www.nicmus.com/community.html]
  * [http://www.nictool.com/]
  * [https://webdns.bountysource.com/ (expired ssl cert)]
