@@ -17,7 +17,6 @@
  * [https://github.com/poweradmin/poweradmin]
  * [https://github.com/leucos/pdnsui]
  * [http://gnupanel.org/]
- * [http://www.darkaslight.com/projects/zoneman]
  * [http://code.google.com/p/pdns-tools/]
  * [https://oss.gonicus.de/labs/gosa]
  * [http://sourceforge.net/projects/dmsmaster/] - Released 2012-10-09
