@@ -1,26 +1,26 @@
- * [http://code.google.com/p/djdns/] last commit in 2009
- * [http://code.google.com/p/freshdns/] screenshots 404, last commit in 2009
- * [http://code.google.com/p/pdns-gui/] last commit in 2011 but apparently in active use
- * [http://code.google.com/p/pdns-ror-admin/] first and last commit in 2007
- * [http://code.google.com/p/pdnsadministrator/] 404
- * [http://code.google.com/p/pdnsfront/] last commit in 2008
- * [http://code.google.com/p/powerdns-webinterface/]
- * [http://kennethkalmer.github.com/powerdns-on-rails/]
- * [http://moxiefoxtrot.com/2009/01/07/powerdns-web-frontend/] demo link dead, project dead? (15 may 2012)
- * [http://sourceforge.net/projects/phpdnsadmin/]
- * [http://sourceforge.net/projects/powerdnsadmin/]
- * [http://sourceforge.net/projects/zoneadmin/]
- * [http://tupa-dns.org/] Monday 03. of April 2006 last news update
- * [http://www.nicmus.com/community.html]
- * [http://www.nictool.com/]
- * [https://webdns.bountysource.com/ (expired ssl cert)]
- * [https://github.com/poweradmin/poweradmin]
- * [https://github.com/leucos/pdnsui]
- * [http://gnupanel.org/]
- * [http://code.google.com/p/pdns-tools/]
- * [https://oss.gonicus.de/labs/gosa]
- * [http://sourceforge.net/projects/dmsmaster/] - Released 2012-10-09
- * [http://pypi.python.org/pypi/django-powerdns-manager]
- * [https://github.com/averna-syd/PowerdnsTango]
- * [https://code.google.com/p/pdnsops/]
- * [https://github.com/atomia/atomiadns/tree/develop/webapp]
+| Project | URL | Language | Health |
+| ------- | --- | -------- | -------|
+| atomiadns | https://github.com/atomia/atomiadns/tree/develop/webapp | Javascript | Last commit in 2013 |
+| django-powerdns-manager | http://pypi.python.org/pypi/django-powerdns-manager | Django | Active, Work in progress |
+| freshdns | https://github.com/funzoneq/freshdns | PHP, AJAX | Active |
+| GNUPanel | http://gnupanel.org/ | PHP | Active |
+| GOsa² | https://oss.gonicus.de/labs/gosa | PHP | Active |
+| JPower Admin | http://www.nicmus.com/community.html | Java | Active |
+| NicTool | http://www.nictool.com/ | Perl | Active |
+| pdnsui | https://github.com/leucos/pdnsui | Ramaze | Active |
+| PowerDNS Administration | http://sourceforge.net/projects/powerdnsadmin/ | PHP | Active |
+| PowerDNS on Rails | http://kennethkalmer.github.com/powerdns-on-rails/ | Ruby on Rails | Active |
+| powerdns-webinterface | http://code.google.com/p/powerdns-webinterface/ | PHP | Active |
+| Poweradmin | https://github.com/poweradmin/poweradmin | PHP | Active |
+| Powerdns Tango | https://github.com/averna-syd/PowerdnsTango | Perl  | Active |
+| TUPA | http://tupa-dns.org/ | PHP, AJAX | Active |
+| ZoneAdmin | http://sourceforge.net/projects/zoneadmin/ | PHP | Active |
+| DNS Master | http://sourceforge.net/projects/dmsmaster/ | PHP, jQuery | Released 2012-10-09 |
+| MoxieDNS | http://moxiefoxtrot.com/2009/01/07/powerdns-web-frontend/ | ??? | demo link dead, project dead? (15 may 2012) |
+| PDNSOps | https://code.google.com/p/pdnsops/ | PHP | Last commit in 2012 |
+| pdns-gui | http://code.google.com/p/pdns-gui/ | PHP | Last commit in 2011 but apparently in active use |
+| phpDNSAdmin | http://sourceforge.net/projects/phpdnsadmin/ | PHP | Last commit in 2011 |
+| djdns | http://code.google.com/p/djdns/ | Django | Last commit in 2009 |
+| pdns-tools | http://code.google.com/p/pdns-tools/ | Python | Last commit in 2009 |
+| pdnsfront | http://code.google.com/p/pdnsfront/ | PHP | Last commit in 2008 |
+| pdns-ror-admin | http://code.google.com/p/pdns-ror-admin/ | Ruby on Rails | First and last commit in 2007 |
