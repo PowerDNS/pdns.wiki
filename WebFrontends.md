@@ -1,6 +1,5 @@
 | Project | URL | Language | Health |
 | ------- | --- | -------- | -------|
-| atomiadns | https://github.com/atomia/atomiadns/tree/develop/webapp | Javascript | Last commit in 2013 |
 | django-powerdns-manager | http://pypi.python.org/pypi/django-powerdns-manager | Django | Active, Work in progress |
 | freshdns | https://github.com/funzoneq/freshdns | PHP, AJAX | Active |
 | GNUPanel | http://gnupanel.org/ | PHP | Active |
@@ -15,6 +14,7 @@
 | Powerdns Tango | https://github.com/averna-syd/PowerdnsTango | Perl  | Active |
 | TUPA | http://tupa-dns.org/ | PHP, AJAX | Active |
 | ZoneAdmin | http://sourceforge.net/projects/zoneadmin/ | PHP | Active |
+| atomiadns | https://github.com/atomia/atomiadns/tree/develop/webapp | Javascript | Last commit in 2013 |
 | DNS Master | http://sourceforge.net/projects/dmsmaster/ | PHP, jQuery | Released 2012-10-09 |
 | MoxieDNS | http://moxiefoxtrot.com/2009/01/07/powerdns-web-frontend/ | ??? | demo link dead, project dead? (15 may 2012) |
 | PDNSOps | https://code.google.com/p/pdnsops/ | PHP | Last commit in 2012 |
