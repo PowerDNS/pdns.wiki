@@ -24,3 +24,4 @@
 | pdns-tools | http://code.google.com/p/pdns-tools/ | Python | Last commit in 2009 |
 | pdnsfront | http://code.google.com/p/pdnsfront/ | PHP | Last commit in 2008 |
 | pdns-ror-admin | http://code.google.com/p/pdns-ror-admin/ | Ruby on Rails | First and last commit in 2007 |
+| DnsShop | https://github.com/tools4isp/dnsshop/ | PHP, JavaScript | Active, code is since 2011 in production |
