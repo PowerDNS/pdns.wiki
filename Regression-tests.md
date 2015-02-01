@@ -29,4 +29,4 @@ sdig can be run as follows:
 $ sdig 127.0.0.1 5300 example.com ANY
 ```
 
-As it is not really meant for human use, the query type at the end is case sensitive! You also can't ommit any parameters.
+As it is not really meant for human use, the query type at the end is case sensitive! You also can't omit any parameters.
