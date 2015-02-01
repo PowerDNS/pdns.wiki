@@ -1,0 +1,197 @@
+Please consult the documentation at http://doc.powerdns.com/recursor-scripting.html before deploying any of those Lua Scripts and be warned that should you do any blocking operations in these Scripts your queries will also block indefinitely and thus any scripting errors may render your recursive nameservice broken.
+
+Always test your Lua script before deploying it to your live recursors.
+
+Additional examples are part of the PowerDNS sources:
+  * https://github.com/PowerDNS/pdns/blob/master/pdns/powerdns-example-script.lua
+  * https://github.com/PowerDNS/pdns/blob/master/pdns/dns64.lua
+
+Feel free to add your own Snipplets - this is a wiki! ;)
+
+## the.time
+
+Wraps your nameservers local time in a TXT record.
+
+```lua
+function preresolve ( ip, destination, domain, qtype )
+        if domain == "the.time."
+        then
+                d=os.date("\"%c\"")
+                ret={
+                        {qtype="16", ttl=1, place="1", content=d},
+                }
+                if qtype == pdns.TXT
+                then
+                        return 0, ret
+                else
+                        return -1, {}
+                end
+        end
+	return -1, {}
+end
+function nxdomain ( ip, destination, domain, qtype )
+	return -1, {}
+end
+```
+
+## NXDOMAIN 'redirect'
+
+Note: this should probably be rewritten as a postresolve script after the release of Recursor 3.4.
+
+This will return an A record if a query for IN A or ANY www.powerdns.org would otherwise give an NXDOMAIN response.
+
+```lua
+ranges={
+        "127.0.0.0/24",         -- localnet for debugging
+}
+hostnames={
+        "www%.powerdns%.org", -- domain we want to be redirect if it triggers an NXDOMAIN response
+}
+function preresolve ( ip, destination, domain, qtype )
+	return -1, {}
+end
+function nxdomain ( ip, destination, domain, qtype )
+	if qtype ~= 1 and qtype ~= 255
+	then
+		return -1, {}
+	end
+	if
+		destination == "4.3.2.1"	-- your recursive nameservice ip
+	then
+		if matchnetmask(ip, ranges) -- this is a c function that the recursor exports to the Lua script
+		then
+			domain=string.lower(domain)
+			for i,v in pairs(hostnames)
+			do
+				if string.find(domain, "^" .. v .. "%.$")
+				then
+					return 0, {
+						{qtype="1", content="1.2.3.4", ttl=3600, place="1"},
+					}
+				end
+			end
+               end
+	end
+	return -1, {}
+end
+```
+
+## WhatsMyIP
+
+Turns your Recursor into a poor man's STUN server.
+
+```lua
+function preresolve (...)
+   ip = arg[1]
+   if #arg == 3 then
+      domain = arg[2]
+      qtype = arg[3]
+   else
+      destination = arg[2]
+      domain = arg[3]
+      qtype = arg[4]
+   end
+
+   if qtype == pdns.TXT and string.lower( domain ) == "whatsmyip." then
+      setvariable()
+      return 0, {{qtype=qtype, ttl=10, place="1", content='"'..ip..'"'}}
+   end
+
+   return -1, {}
+end
+
+function nxdomain (...)
+   ip = arg[1]
+   if #arg == 3 then
+      domain = arg[2]
+      qtype = arg[3]
+   else
+      destination = arg[2]
+      domain = arg[3]
+      qtype = arg[4]
+   end
+
+   return -1, {}
+end
+```
+
+## Furnish private IP address inside LAN
+
+Note: this should probably be rewritten as a postresolve script after the release of Recursor 3.4.
+
+Here we use "preresolve" to return a private IP address in the 192.168.x.x range for a host when inside a LAN. For example, the DynDNS-managed hostname "mymachine.homelinux.org" should yield the public IP address of the LAN gateway when queried on the Internet (where the query goes to the DynDNS nameservers), but 192.168.0.10 when queried on the LAN (where the query should go to locally configured pdns-recursor). For fun and Lua training, we also translate the numeric query type to its cleartext representation when logging.
+
+```lua
+-- Provide a function to translate the query type to to a cleartext string.
+-- If the query type is unknown, its numeric value is returned as string.
+-- The query types have been copy/pasted from wikipedia with a passage through
+-- a spreadsheet program.
+
+do 
+   local qtt = {
+      [1]       = "A",
+      [28]      = "AAAA",
+      [18]      = "AFSDB",
+      [42]      = "APL",
+      [37]      = "CERT",
+      [5]       = "CNAME",
+      [49]      = "DHCID",
+      [32769]   = "DLV",
+      [39]      = "DNAME",
+      [48]      = "DNSKEY",
+      [43]      = "DS",
+      [55]      = "HIP",
+      [45]      = "IPSECKEY",
+      [25]      = "KEY",
+      [36]      = "KX",
+      [29]      = "LOC",
+      [15]      = "MX",
+      [35]      = "NAPTR",
+      [2]       = "NS",
+      [47]      = "NSEC",
+      [50]      = "NSEC3",
+      [51]      = "NSEC3PARAM",
+      [12]      = "PTR",
+      [46]      = "RRSIG",
+      [17]      = "RP",
+      [24]      = "SIG",
+      [6]       = "SOA",
+      [99]      = "SPF",
+      [33]      = "SRV",
+      [44]      = "SSHFP",
+      [32768]   = "TA",
+      [249]     = "TKEY",
+      [250]     = "TSIG",
+      [16]      = "TXT" }
+
+   function translateQtype ( qtype ) 
+      local str = qtt[qtype]
+      if str then
+         return str
+      else 
+         return tostring(qtype)
+      end
+   end
+
+   -- example: print ( translateQtype( 161 ) ) --> "161"
+   --          print ( translateQtype( 249 ) ) --> "TKEY"
+
+end
+
+-- "preresolve" is called by pdns-resolver. 
+-- The parameter list is the old style one (prior to version. 3.1.7)
+-- for newer versions, use preresolve ( requestorip, acceptorip, domain, qtype )
+-- Look in the system logfile for the logging text.
+
+function preresolve ( requestorip, domain, qtype )
+
+        pdnslog ("preresolve() called by " .. tostring(requestorip) .. " for domain=" .. tostring(domain) .. ", type=" .. translateQtype(qtype) )
+
+        if domain == "mymachine.homelinux.org." and qtype == pdns.A
+        then
+            return 0,  { {qtype=pdns.A, content="192.168.0.10"} }
+        else
+            return -1, {}
+        end
+end
+```
