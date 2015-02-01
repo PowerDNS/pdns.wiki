@@ -1,4 +1,5 @@
 1. Decide on a version number
+1. Update public suffix list in `pdns/effective_tld_names.dat`
 1. Create a release branch (`rel/auth-3.3`), either from master or from the previous release
 1. On `master`, update docs noting version number, release date and all relevant changes (`build-scripts/git-to-changelog auth-3.2..auth-3.3` might help!)
 1. Wait for Jenkins to successfully build, test and package the release branch with the edits above ([rec] do a 1 million bulktest run with this build, check recursor.log for weird failures)
