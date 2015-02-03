@@ -12,5 +12,5 @@
 1. if this is a final release, update www.powerdns.com too (`git show dfe82b25d2ffa53ab2ff00c465c4a0bd3aa998b5`)
 send out announcements to pdns-dev/pdns-announce/pdns-users (`gpg --clearsign -u netherlabs < announce-3.2-final > announce-3.2-final.signed`)
 1. post on blog - this will also announce to twitter and facebook
-1. announce on G+, linkedin, freecode - do this for RCs too, to all sites!
+1. announce on G+, linkedin - do this for RCs too, to all sites!
 1. update wikipedia and irc topic (for final releases)
