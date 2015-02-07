@@ -2,7 +2,7 @@
 
 | Project | Language | Health |
 | ------- | -------- | -------|
-| [NSEdit](https://github.com/tuxis-ie/nsedit)  | PHP/JS      | Active |
+| [nsedit](https://github.com/tuxis-ie/nsedit)  | PHP/JS      | Active |
 | [pdnscontrol](https://github.com/PowerDNS/pdnscontrol)  | Python/JS      | Active |
 
 
