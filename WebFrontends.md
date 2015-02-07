@@ -1,3 +1,13 @@
+# PowerDNS API based
+
+| Project | Language | Health |
+| ------- | -------- | -------|
+| [NSEdit](https://github.com/tuxis-ie/nsedit)  | PHP/JS      | Active |
+| [pdnscontrol](https://github.com/PowerDNS/pdnscontrol)  | Python/JS      | Active |
+
+
+# Direct SQL Database Access based
+
 | Project | Language | Health |
 | ------- | -------- | -------|
 | [django-powerdns-manager](http://pypi.python.org/pypi/django-powerdns-manager) | Django | Active, Work in progress |
