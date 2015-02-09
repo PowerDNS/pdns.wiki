@@ -1,3 +1,5 @@
 Welcome to the pdns wiki!
 
-{{toc}}
+h1. Migration
+
+[[Migrating-DBs-FROM-MyDNS]]
