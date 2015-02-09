@@ -31,10 +31,11 @@ Download file from
 Tomáš Šimek <tomas@simek.info>
 
 --
+# Migrate MyDNS MariaDB/MySQL from MyDNS to PowerDNS
 
 For those looking to do it on a DB Server directly, the following lines might be helpful. It assumes that you have been using the active record feature within MyDNS and adds a simple history to the records. The script assumes you remain within the same database if you don't change the sql statements.
 
-## Migrate MyDNS MariaDB/MySQL from MyDNS to PowerDNS
+The conversion has been done on a live system where pdns was listening on Port 5300 besides mydns on port 53, where I did all the tests necessary before switching.
 
 mydns2powerdns.sql
 ```
