@@ -183,7 +183,7 @@ DELETE r FROM `records` r LEFT JOIN `domains` d ON d.id=r.domain_id WHERE d.id I
 INSERT INTO zones (domain_id,owner,zone_templ_id) (SELECT id,1,1 FROM domains);
 ```
 
-## German Text on http://www.std-soft.com/hm-service/81-c-std-service-code/6-migration-mysql-daten-von-mydns-auf-powerdns-migrieren
+German Text on http://www.std-soft.com/hm-service/81-c-std-service-code/6-migration-mysql-daten-von-mydns-auf-powerdns-migrieren
 
 ## Author
 
