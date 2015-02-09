@@ -30,7 +30,8 @@ Download file from
 ## Author
 Tomáš Šimek <tomas@simek.info>
 
---
+***
+
 # Migrate MyDNS MariaDB/MySQL from MyDNS to PowerDNS
 
 For those looking to do it on a DB Server directly, the following lines might be helpful. It assumes that you have been using the active record feature within MyDNS and adds a simple history to the records. The script assumes you remain within the same database if you don't change the sql statements.
