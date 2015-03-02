@@ -14,7 +14,7 @@ You'll now find a `real_result` file in your new directory. Check if the results
 
 The syntax above expects a PowerDNS running on port 5300, btw. You need to start powerdns with the named.conf as found in the regression-tests directory, or feed it through `zone2sql` if you want to test the sql backends.
 
-https://raw.githubusercontent.com/PowerDNS/pdns/master/regression-tests/README has current information on running tests.
+https://raw.githubusercontent.com/PowerDNS/pdns/master/regression-tests/README.md has current information on running tests.
 
 When you write new tests, please open a pull request with your changes.
 
