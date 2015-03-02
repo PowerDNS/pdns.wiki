@@ -3,8 +3,8 @@
 1. Create a release branch (`rel/auth-3.3`), either from master or from the previous release
 1. Wait for Jenkins to successfully build, test and package the release branch with the edits above ([rec] do a 1 million bulktest run with this build, check recursor.log for weird failures)
 1. tag it! `git tag -a auth-3.3-rc1`
-1. push it
-1. do a build ( https://autotest.powerdns.com/job/auth-git/ or /recursor-git/ -> Build Now), enter the tag (`auth-3.3-rc1`) (or from CLI: `jenkins build auth-git -p PDNS_TAG=auth-3.4.0-rc2`)
+1. push it `git push origin TAG-NAME`
+1. do a build ( https://autotest.powerdns.com/job/auth-git/ or /recursor-git/ -> Build With Parameters), enter the tag (`auth-3.3-rc1`) (or from CLI: `jenkins build auth-git -p PDNS_TAG=auth-3.4.0-rc2`)
 1. while waiting for the build, write the release announcement
 1. update secpoll zone
 1. when the build is done, copy the packages and tar.bz2 to the right spots
