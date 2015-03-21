@@ -19,7 +19,7 @@
 | [pdnsui](https://github.com/leucos/pdnsui) | Ramaze | Active |
 | [PowerDNS Administration](http://sourceforge.net/projects/powerdnsadmin/) | PHP | Active |
 | [PowerDNS on Rails](http://kennethkalmer.github.com/powerdns-on-rails/) | Ruby on Rails | Active |
-| [powerdns-webinterface](http://code.google.com/p/powerdns-webinterface/) | PHP | Active |
+| [powerdns-webinterface](http://code.google.com/p/powerdns-webinterface/) | PHP | Last commit May 2013 |
 | [Poweradmin](https://github.com/poweradmin/poweradmin) | PHP | Active |
 | [Powerdns Tango](https://github.com/averna-syd/PowerdnsTango) | Perl  | Active |
 | [TUPA](http://tupa-dns.org/) | PHP, AJAX | Active |
