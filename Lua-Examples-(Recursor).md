@@ -13,7 +13,7 @@ Feel free to add your own Snipplets - this is a wiki! ;)
 Wraps your nameservers local time in a TXT record.
 
 ```lua
-function preresolve ( ip, destination, domain, qtype )
+function preresolve ( remoteip, domain, qtype )
         if domain == "the.time."
         then
                 d=os.date("\"%c\"")
@@ -29,7 +29,7 @@ function preresolve ( ip, destination, domain, qtype )
         end
 	return -1, {}
 end
-function nxdomain ( ip, destination, domain, qtype )
+function nxdomain ( remoteip, domain, qtype )
 	return -1, {}
 end
 ```
@@ -47,31 +47,27 @@ ranges={
 hostnames={
         "www%.powerdns%.org", -- domain we want to be redirect if it triggers an NXDOMAIN response
 }
-function preresolve ( ip, destination, domain, qtype )
+function preresolve ( remoteip, domain, qtype )
 	return -1, {}
 end
-function nxdomain ( ip, destination, domain, qtype )
+function nxdomain ( remoteip, domain, qtype )
 	if qtype ~= 1 and qtype ~= 255
 	then
 		return -1, {}
 	end
-	if
-		destination == "4.3.2.1"	-- your recursive nameservice ip
+	if matchnetmask(remoteip, ranges) -- this is a c function that the recursor exports to the Lua script
 	then
-		if matchnetmask(ip, ranges) -- this is a c function that the recursor exports to the Lua script
-		then
-			domain=string.lower(domain)
-			for i,v in pairs(hostnames)
-			do
-				if string.find(domain, "^" .. v .. "%.$")
-				then
-					return 0, {
-						{qtype="1", content="1.2.3.4", ttl=3600, place="1"},
-					}
-				end
+		domain=string.lower(domain)
+		for i,v in pairs(hostnames)
+		do
+			if string.find(domain, "^" .. v .. "%.$")
+			then
+				return 0, {
+					{qtype="1", content="1.2.3.4", ttl=3600, place="1"},
+				}
 			end
-               end
-	end
+		end
+        end
 	return -1, {}
 end
 ```
