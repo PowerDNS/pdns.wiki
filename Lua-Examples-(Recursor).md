@@ -45,7 +45,7 @@ ranges={
         "127.0.0.0/24",         -- localnet for debugging
 }
 hostnames={
-        "www%.powerdns%.org", -- domain we want to be redirect if it triggers an NXDOMAIN response
+        "nothere%.example%.com", -- domain we want to be redirect if it triggers an NXDOMAIN response
 }
 function preresolve ( remoteip, domain, qtype )
 	return -1, {}
