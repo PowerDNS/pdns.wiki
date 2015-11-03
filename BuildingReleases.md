@@ -8,7 +8,6 @@
 1. while waiting for the build, write the release announcement
 1. update secpoll zone
 1. when the build is done, copy the packages and tar.bz2 to the right spots
-1. do a doc rebuild
 1. if this is a final release, update www.powerdns.com too (`git show dfe82b25d2ffa53ab2ff00c465c4a0bd3aa998b5`)
 send out announcements to pdns-dev/pdns-announce/pdns-users (`gpg --clearsign -u netherlabs < announce-3.2-final > announce-3.2-final.signed`)
 1. post on blog - this will also announce to twitter and facebook
