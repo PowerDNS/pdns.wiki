@@ -1,4 +1,18 @@
-# Auth
+# 4.0 and up and dnsdist
+
+# dnsdist
+1. tag the commit `git tag -a dnsdist-X.Y.Z` (tag prereleases as `dnsdist-X.Y.Z-{alpha,beta,rc}W)
+1. Login to the webinterface at `builder.powerdns.com`
+1. "Builds >> Builders >> create-dnsdist-tar-bz2"
+1. (top right) "force-create-dnsdist-tar-bz2"
+1. Fill in the tag at "revision", check the "is_release"-checkbox hit "Start build"
+1. wait for tarballs and packages to be created
+1. Copy tarball to the right place on `downloads.powerdns.com`
+1. TODO: publish packages
+
+
+# pre 4.0
+## Auth
 1. Decide on a version number
 1. Wait for Jenkins to successfully build, test and package the release branch with the edits above
 1. tag it! `git tag -a auth-3.3-rc1`
@@ -16,7 +30,7 @@ send out announcements to pdns-dev/pdns-announce/pdns-users (`gpg --clearsign -u
 1. update wikipedia and irc topic (for final releases)
 1. `#dns` on freenode update (ask twkm)
 
-# Recursor
+## Recursor
 1. Decide on a version number
 1. Update public suffix list in `pdns/effective_tld_names.dat`
 1. Wait for Jenkins to successfully build, test and package the release branch with the edits above ([rec] do a 1 million bulktest run with this build, check recursor.log for weird failures)
