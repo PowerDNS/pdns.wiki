@@ -8,9 +8,23 @@
 1. Fill in the tag at "revision", check the "is_release"-checkbox (this enables special version name processing)
 1. Hit "Start build"
 1. wait for tarballs and packages to be created
-1. Copy tarball to the right place on `downloads.powerdns.com`
-1. TODO: publish packages
 
+## Uploading and signing the tarball
+1. Sign the tarball with your gpg key with your powerdns.com address on it. Both `--detach-sign` and `--detach-sign --armor`
+1. Upload the tarball and signatures to the right place on `downloads.powerdns.com`
+
+
+## Publishing RPMs
+1. Upload the packages, sorted by release (e.g. el6 and el7) to `repo1.powerdns.com`
+1. Become the user `repo`: `sudo -u repo -i` and start bash (this'll launch gpg agent)
+1. now `cp` the files to `/srv/repo/upload` (they must now be owned by `repo` and in a writable dir)
+1. run `createrepo_wrapper $OS $RELEASE $REPO /srv/upload/$OS/$RELEASE/*.rpm` e.g.: `createrepo_wrapper centos 6 dnsdist-10 upload/el6/dnsdist-*` for every RPM repo we have packages for. Fill in the passphrase and hit enter
+
+*Note*: reprepro with a passphrased key is broken at the moment, remove the passphrase from the key before starting and re-add it immidiatly after
+## Publishing debs
+1. Upload the packages to `repo1.powerdns.com`
+1. Become the user `repo`: `sudo -u repo -i` and start bash (this'll launch gpg agent)
+1. For every repo, add the right packages: `reprepro -b /srv/repo/$OS includedeb $RELEASE-dnsdist-$REPO /path/to/dnsdist*$RELEASE*.deb` e.g: `reprepro -b /srv/repo/ubuntu includedeb trusty-dnsdist-10 ~pieter/dnsdist-1-alpha1/ubuntu/dnsdist*trusty*.deb`. fill in the passphrase.
 
 # pre 4.0
 ## Auth
