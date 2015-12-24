@@ -5,7 +5,8 @@
 1. Login to the webinterface at `builder.powerdns.com`
 1. "Builds >> Builders >> create-dnsdist-tar-bz2"
 1. (top right) "force-create-dnsdist-tar-bz2"
-1. Fill in the tag at "revision", check the "is_release"-checkbox hit "Start build"
+1. Fill in the tag at "revision", check the "is_release"-checkbox (this enables special version name processing)
+1. Hit "Start build"
 1. wait for tarballs and packages to be created
 1. Copy tarball to the right place on `downloads.powerdns.com`
 1. TODO: publish packages
