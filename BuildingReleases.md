@@ -20,7 +20,7 @@
 1. now `cp` the files to `/srv/repo/upload` (they must now be owned by `repo` and in a writable dir)
 1. run `createrepo_wrapper $OS $RELEASE $REPO /srv/upload/$OS/$RELEASE/*.rpm` e.g.: `createrepo_wrapper centos 6 dnsdist-10 upload/el6/dnsdist-*` for every RPM repo we have packages for. Fill in the passphrase and hit enter
 
-*Note*: reprepro with a passphrased key is broken at the moment, remove the passphrase from the key before starting and re-add it immidiatly after
+*Note*: reprepro with a passphrased key is broken at the moment, remove the passphrase from the key before starting and re-add it immediately after
 ## Publishing debs
 1. Upload the packages to `repo1.powerdns.com`
 1. Become the user `repo`: `sudo -u repo -i` and start bash (this'll launch gpg agent)
