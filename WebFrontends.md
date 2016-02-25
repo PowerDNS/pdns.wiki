@@ -14,6 +14,7 @@
 | [django-powerdns-manager](http://pypi.python.org/pypi/django-powerdns-manager) | Django | Active, Work in progress |
 | [freshdns](https://github.com/funzoneq/freshdns) | PHP, AJAX | Active |
 | [GNUPanel](http://gnupanel.org/) | PHP | Active |
+| [PDNS Manager](https://pdnsmanager.lmitsystems.de/)| PHP | Active |
 | [GOsa²](https://oss.gonicus.de/labs/gosa) | PHP | Active |
 | [JPower Admin](http://www.nicmus.com/community.html) | Java | Active |
 | [NicTool](http://www.nictool.com/) | Perl | Active |
