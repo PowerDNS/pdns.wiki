@@ -12,20 +12,20 @@
 | Project | Language | Health |
 | ------- | -------- | -------|
 | [django-powerdns-manager](http://pypi.python.org/pypi/django-powerdns-manager) | Django | Active, Work in progress |
-| [freshdns](https://github.com/funzoneq/freshdns) | PHP, AJAX | Active |
-| [GNUPanel](http://gnupanel.org/) | PHP | Active |
+| [freshdns](https://github.com/funzoneq/freshdns) | PHP, AJAX | Last Commit Jun 13, 2014 |
+| [GNUPanel](http://gnupanel.org/) | PHP | Laste Release 2013-07-20|
 | [PDNS Manager](https://pdnsmanager.lmitsystems.de/)| PHP | Active |
-| [GOsa²](https://oss.gonicus.de/labs/gosa) | PHP | Active |
-| [JPower Admin](http://www.nicmus.com/community.html) | Java | Active |
+| [GOsa²](https://oss.gonicus.de/labs/gosa) | PHP | Last Release 2012-05-09|
+| [JPower Admin](http://www.nicmus.com/community.html) | Java | Last Release 2014-02-12 |
 | [NicTool](http://www.nictool.com/) | Perl | Active |
-| [pdnsui](https://github.com/leucos/pdnsui) | Ramaze | Active |
-| [PowerDNS Administration](http://sourceforge.net/projects/powerdnsadmin/) | PHP | Active |
-| [PowerDNS on Rails](http://kennethkalmer.github.com/powerdns-on-rails/) | Ruby on Rails | Active |
+| [pdnsui](https://github.com/leucos/pdnsui) | Ramaze | Last Commit Jan 9, 2014 |
+| [PowerDNS Administration](http://sourceforge.net/projects/powerdnsadmin/) | PHP | Laste Release 2005-03-24|
+| [PowerDNS on Rails](http://kennethkalmer.github.com/powerdns-on-rails/) | Ruby on Rails | Last Commit Sep 30, 2015 
 | [powerdns-webinterface](http://code.google.com/p/powerdns-webinterface/) | PHP | Last commit May 2013 |
 | [Poweradmin](https://github.com/poweradmin/poweradmin) | PHP | Active |
-| [Powerdns Tango](https://github.com/averna-syd/PowerdnsTango) | Perl  | Active |
-| [TUPA](http://tupa-dns.org/) | PHP, AJAX | Active |
-| [ZoneAdmin](http://sourceforge.net/projects/zoneadmin/) | PHP | Active |
+| [Powerdns Tango](https://github.com/averna-syd/PowerdnsTango) | Perl  | Last Commit May 21, 2014 |
+| [TUPA](http://tupa-dns.org/) | PHP, AJAX | Last Release 2006-03-16|
+| [ZoneAdmin](http://sourceforge.net/projects/zoneadmin/) | PHP | Webpage dead|
 | [atomiadns](https://github.com/atomia/atomiadns/tree/develop/webapp) | Javascript | Last commit in 2013 |
 | [DNS Master](http://sourceforge.net/projects/dmsmaster/) | PHP, jQuery | Released 2012-10-09 |
 | [MoxieDNS](http://moxiefoxtrot.com/2009/01/07/powerdns-web-frontend/) | ??? | demo link dead, project dead? (15 may 2012) |
