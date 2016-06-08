@@ -6,6 +6,7 @@
 | [pdnscontrol](https://github.com/PowerDNS/pdnscontrol)  | Python/JS      | Active |
 | [yapdnsui](https://github.com/xbgmsharp/yapdnsui)  | express.js   | Active |
 | [PowerDNS-Admin](https://github.com/ngoduykhanh/PowerDNS-Admin)  | Python/JS   | Active |
+| [PowerDNS-Shell-Wrapper](https://github.com/opensource-expert/powerdns-shell-wrapper) (API based command-line tool) | Shell/Curl/JQ | Active |
 
 # Direct SQL Database Access based
 
