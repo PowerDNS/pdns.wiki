@@ -5,10 +5,10 @@
 | [nsedit](https://github.com/tuxis-ie/nsedit) | PHP/JS | Active |
 | [pdnscontrol](https://github.com/PowerDNS/pdnscontrol) | Python/JS | Active |
 | [PowerDNS-Admin](https://github.com/ngoduykhanh/PowerDNS-Admin) | Python/JS | Active |
-| [PowerDNS-Shell-Wrapper](https://github.com/opensource-expert/powerdns-shell-wrapper) (API based command-line tool) | Shell/Curl/JQ | Active |
+| [PowerDNS-Shell-Wrapper](https://github.com/opensource-expert/powerdns-shell-wrapper)<br>(API based command-line tool) | Shell/Curl/JQ | Active |
 | [yapdnsui](https://github.com/xbgmsharp/yapdnsui) | express.js | Active |
-| [PoweREST](https://github.com/alexdo/powerest#powerest) | React.js | Latest commit 2015-05-31 |
-| [powr](https://github.com/porjo/powr) | AngularJS | Latest commit 2015-02-15 |
+| [PoweREST](https://github.com/alexdo/powerest#powerest) | React.js | Latest Commit 2015-05-31 |
+| [powr](https://github.com/porjo/powr) | AngularJS | Latest Commit 2015-02-15 |
 
 # Direct SQL Database Access based
 
@@ -37,6 +37,6 @@
 | [PDNSOps](https://code.google.com/p/pdnsops/) | PHP | Last Commit 2012-02-12 |
 | [pdns-ror-admin](http://code.google.com/p/pdns-ror-admin/) | Ruby on Rails | First/Last Commit in 2007-06-01 |
 | [TUPA](http://tupa-dns.org/) | PHP, AJAX | Last Release 2006-03-16 |
-| [djdns](http://code.google.com/p/djdns/) | Django | Last commit in 2009 |
-| [pdns-tools](http://code.google.com/p/pdns-tools/) | Python | Last commit in 2009 |
-| [pdnsfront](http://code.google.com/p/pdnsfront/) | PHP | Last commit in 2008 |
+| [djdns](http://code.google.com/p/djdns/) | Django | Last Commit in 2009 |
+| [pdns-tools](http://code.google.com/p/pdns-tools/) | Python | Last Commit in 2009 |
+| [pdnsfront](http://code.google.com/p/pdnsfront/) | PHP | Last Commit in 2008 |
