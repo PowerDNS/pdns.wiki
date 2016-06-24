@@ -7,7 +7,7 @@
 | [PowerDNS-Admin](https://github.com/ngoduykhanh/PowerDNS-Admin) | Python/JS | Active |
 | [PowerDNS-Shell-Wrapper](https://github.com/opensource-expert/powerdns-shell-wrapper)<br>(API based command-line tool) | Shell/Curl/JQ | Active |
 | [yapdnsui](https://github.com/xbgmsharp/yapdnsui) | express.js | Active |
-| [PoweREST](https://github.com/alexdo/powerest#powerest) | React.js | Latest Commit 2015-05-31 |
+| [PoweREST](https://github.com/alexdo/powerest) | React.js | Latest Commit 2015-05-31 |
 | [powr](https://github.com/porjo/powr) | AngularJS | Latest Commit 2015-02-15 |
 
 # Direct SQL Database Access based
@@ -15,7 +15,7 @@
 | Project | Language | Health |
 | ------- | -------- | -------|
 | [django-powerdns-manager](http://pypi.python.org/pypi/django-powerdns-manager) | Django | Active, Work in progress |
-| [DnsShop](https://github.com/tools4isp/dnsshop/) | PHP, JavaScript | Active, code is since 2011 in production |
+| [DnsShop](https://github.com/tools4isp/dnsshop/) | PHP/JS | Active, code is since 2011 in production |
 | [NicTool](http://www.nictool.com/) | Perl | Active |
 | [PDNS Manager](https://pdnsmanager.lmitsystems.de/)| PHP | Active |
 | [Poweradmin](https://github.com/poweradmin/poweradmin) | PHP | Active |
