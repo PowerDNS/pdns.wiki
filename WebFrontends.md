@@ -21,22 +21,22 @@
 | [Poweradmin](https://github.com/poweradmin/poweradmin) | PHP | Active |
 | [atomiadns](https://github.com/atomia/atomiadns/tree/develop/webapp) | JS | Active |
 | [PowerDNS on Rails](http://kennethkalmer.github.com/powerdns-on-rails/) | Ruby on Rails | Last Commit 2015-09-30 |
+| [pdns-gui](http://code.google.com/p/pdns-gui/) | PHP | Last Commit 2014-11-18, but apparently in active use |
 | [freshdns](https://github.com/funzoneq/freshdns) | PHP, AJAX | Last Commit 2014-06-13 |
 | [Powerdns Tango](https://github.com/averna-syd/PowerdnsTango) | Perl  | Last Commit 2014-05-21 |
 | [JPower Admin](http://www.nicmus.com/community.html) | Java | Last Release 2014-02-12 |
 | [pdnsui](https://github.com/leucos/pdnsui) | Ramaze | Last Commit 2014-01-09 |
 | [ZoneAdmin](http://open.megabit.net/index.php?section=pro_home&project=ZoneAdmin) | PHP | Last Release 2013-10-07 |
 | [GNUPanel](http://gnupanel.org/) | PHP | Last Release 2013-07-20 |
+| [phpDNSAdmin](http://sourceforge.net/projects/phpdnsadmin/) | PHP | Last Release 2013-05-16 |
 | [powerdns-webinterface](http://code.google.com/p/powerdns-webinterface/) | PHP | Last Commit 2013-05-14 |
+| [PowerDNS Administration](http://sourceforge.net/projects/powerdnsadmin/) | PHP | Last Release 2013-03-22 |
 | [DNS Master](http://sourceforge.net/projects/dmsmaster/) | PHP, jQuery | Released 2012-10-09 |
 | [MoxieDNS](http://moxiefoxtrot.com/2009/01/07/powerdns-web-frontend/) | ??? | demo-url & project dead? (2012-05-15) |
 | [GOsa²](https://oss.gonicus.de/labs/gosa) | PHP | Last Release 2012-05-09 |
 | [PDNSOps](https://code.google.com/p/pdnsops/) | PHP | Last Commit 2012-02-12 |
-| [pdns-gui](http://code.google.com/p/pdns-gui/) | PHP | Last Commit 2011-11-18, but apparently in active use |
-| [phpDNSAdmin](http://sourceforge.net/projects/phpdnsadmin/) | PHP | Last Commit 2011-09-12 |
-| [pdns-ror-admin](http://code.google.com/p/pdns-ror-admin/) | Ruby on Rails | First and last commit in 2007 |
+| [pdns-ror-admin](http://code.google.com/p/pdns-ror-admin/) | Ruby on Rails | First/Last Commit in 2007-06-01 |
 | [TUPA](http://tupa-dns.org/) | PHP, AJAX | Last Release 2006-03-16 |
-| [PowerDNS Administration](http://sourceforge.net/projects/powerdnsadmin/) | PHP | Last Release 2005-03-24 |
 | [djdns](http://code.google.com/p/djdns/) | Django | Last commit in 2009 |
 | [pdns-tools](http://code.google.com/p/pdns-tools/) | Python | Last commit in 2009 |
 | [pdnsfront](http://code.google.com/p/pdnsfront/) | PHP | Last commit in 2008 |
