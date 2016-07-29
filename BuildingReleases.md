@@ -1,6 +1,11 @@
 # 4.0 and up and dnsdist
 
-## dnsdist
+## Before
+1. Write changelogs
+1. Update secpoll zonefile
+1. Write draft blogpost
+
+## Building the tarballs and packages
 1. tag the commit `git tag -a dnsdist-X.Y.Z` (tag prereleases as `dnsdist-X.Y.Z-{alpha,beta,rc}`)
 1. Login to the webinterface at `builder.powerdns.com`
 1. "Builds >> Builders >> create-dnsdist-tar-bz2"
@@ -10,21 +15,32 @@
 1. wait for tarballs and packages to be created
 
 ## Uploading and signing the tarball
+1. (on download1.powerdns.com) Copy the tarball to /releases. e.g. `cp /srv/www/downloads.powerdns.com/autobuilt/recursor/pdns-recursor-4.0.1.tar.bz2 /srv/www/downloads.powerdns.com/releases`
+1. Copy the tarball to your local system for signing (e.g. `rsync download1.powerdns.com:/srv/www/downloads.powerdns.com/releases/pdns-recursor-4.0.1.tar.bz .`)
 1. Sign the tarball with your gpg key with your powerdns.com address on it. Both `--detach-sign` and `--detach-sign --armor`
-1. Upload the tarball and signatures to the right place on `downloads.powerdns.com`
+1. Upload the signature files to the right place on `downloads.powerdns.com` (e.g. `rsync *.tar.bz2.* download1.powerdns.com:/srv/www/downloads.powerdns.com/releases/`)
 
+## Publishing packages
+1. (on repo1.powerdns.com, in your homedir) `mkdir rec-401`
+1. (on download1.powerdns.com, use `ssh -A`) `find /srv/www/downloads.powerdns.com/autobuilt/recursor/ -name 'pdns*4.0.1*' -exec rsync --progress {} repo.powerdns.com:rec-401 \;`
+1. (on repo1.powerdns.com) Copy the packages to folders for easy publishing `cd rec-401; /home/pieter/move_pkgs.sh`
+1. (on repo1.powerdns.com) Become the user `repo`: `sudo -u repo -i` and start bash
+1. (on repo1.powerdns.com, as `repo`) Copy the dir from your homedir. `cp ~YOU/rec-401 /srv/repo/upload`
+1. (on repo1.powerdns.com, as `repo`) Publish the CentOS RPMs: `for x in 6 7; do createrepo_wrapper centos $x rec-40 /srv/repo/upload/centos/$x/pdns-*.rpm; done`
+1. (if auth) (on repo1.powerdns.com, as `repo`) Publish the SLES RPMs: `createrepo_wrapper sles 12.1 auth-40 sles/121/pdns-*.rpm`
+1. (on repo1.powerdns.com, as `repo`) Publish the Ubuntu debs: `for x in wily xenial trusty; do reprepro -b /srv/repo/ubuntu/ includedeb $x-rec-40 ubuntu/$x/*.deb ; done`
+1. (on repo1.powerdns.com, as `repo`) Publish the Debian debs: `reprepro -b /srv/repo/debian/ includedeb jessie-rec-40 debian/jessie/*.deb`
+1. (on repo1.powerdns.com, as `repo`) Publish the Raspbian debs: `reprepro -b /srv/repo/raspbian/ includedeb jessie-rec-40 raspbian/jessie/*.deb`
 
-## Publishing RPMs
-1. Upload the packages, sorted by release (e.g. el6 and el7) to `repo1.powerdns.com`
-1. Become the user `repo`: `sudo -u repo -i` and start bash (this'll launch gpg agent)
-1. now `cp` the files to `/srv/repo/upload` (they must now be owned by `repo` and in a writable dir)
-1. run `createrepo_wrapper $OS $RELEASE $REPO /srv/upload/$OS/$RELEASE/*.rpm` e.g.: `createrepo_wrapper centos 6 dnsdist-10 upload/el6/dnsdist-*` for every RPM repo we have packages for. Fill in the passphrase and hit enter
+*Note*: reprepro with a passphrased key is broken at the moment, remove the passphrase from the key before starting and re-add it immediately after.
 
-*Note*: reprepro with a passphrased key is broken at the moment, remove the passphrase from the key before starting and re-add it immediately after
-## Publishing debs
-1. Upload the packages to `repo1.powerdns.com`
-1. Become the user `repo`: `sudo -u repo -i` and start bash (this'll launch gpg agent)
-1. For every repo, add the right packages: `reprepro -b /srv/repo/$OS includedeb $RELEASE-dnsdist-$REPO /path/to/dnsdist*$RELEASE*.deb` e.g: `reprepro -b /srv/repo/ubuntu includedeb trusty-dnsdist-10 ~pieter/dnsdist-1-alpha1/ubuntu/dnsdist*trusty*.deb`. fill in the passphrase.
+## Announce
+1. Post on blog - this will also announce to twitter and facebook
+1. If this is a final release, update www.powerdns.com too (`git show dfe82b25d2ffa53ab2ff00c465c4a0bd3aa998b5`)
+1. Send out **SIGNED** announcements to pdns-dev/pdns-announce/pdns-users
+1. announce on G+, linkedin - do this for RCs too, to all sites!
+1. update wikipedia and irc topic (for final releases)
+1. `#dns` on freenode update (ask twkm)
 
 # pre 4.0
 ## Auth
