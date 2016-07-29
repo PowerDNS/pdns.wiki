@@ -79,4 +79,4 @@ send out announcements to pdns-dev/pdns-announce/pdns-users (`gpg --clearsign -u
 1. post on blog - this will also announce to twitter and facebook
 1. announce on G+, linkedin - do this for RCs too, to all sites!
 1. update wikipedia and irc topic (for final releases)
-1. `#dns` on freenode update (ask twkm)
+1. `#dns` on freenode update (send PR to https://github.com/dns-channel/dns-channel.github.io or ask @Habbie who can just push)
