@@ -58,18 +58,17 @@ function nxdomain ( remoteip, domain, qtype )
 		do
 			if string.find(domain, "^" .. v .. "%.$")
 			then
-	                        if qtype == pdns.A or qtype == pdns.ANY
-	                        then
-		                        return 0, {
-					        {qtype=pdns.A, content="1.2.3.4", ttl=3600, place="1"},
-				        }
-                                else
-                                        return 0, {}
-	                        end
-				
+				if qtype == pdns.A or qtype == pdns.ANY
+				then
+					return 0, {
+						{qtype=pdns.A, content="1.2.3.4", ttl=3600, place="1"},
+					}
+				else
+					return 0, {}
+				end
 			end
 		end
-        end
+	end
 	return -1, {}
 end
 ```
