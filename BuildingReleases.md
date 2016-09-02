@@ -68,12 +68,10 @@ send out announcements to pdns-dev/pdns-announce/pdns-users (`gpg --clearsign -u
 1. push it `git push origin TAG-NAME`
 1. do a build ( https://autotest.powerdns.com/job/auth-git/ or /recursor-git/ -> Build With Parameters), enter the tag (`auth-3.3-rc1`) (or from CLI: `jenkins build auth-git -p PDNS_TAG=auth-3.4.0-rc2`)
 1. Create a new release branch (`rel/auth-3.3`) from the current release branch or master for the next release
-1. Delete the release branch from the just-tagged release
 1. do a build ( https://autotest.powerdns.com/job/auth-git/ or /recursor-git/ -> Build With Parameters), enter the tag (`auth-3.3-rc1`) (or from CLI: `jenkins build auth-git -p PDNS_TAG=auth-3.4.0-rc2`)
 1. while waiting for the build, write the release announcement
 1. update secpoll zone
 1. when the build is done, copy the packages and tar.bz2 to the right spots
-1. Delete the release branch from the just-tagged release
 1. if this is a final release, update www.powerdns.com too (`git show dfe82b25d2ffa53ab2ff00c465c4a0bd3aa998b5`)
 send out announcements to pdns-dev/pdns-announce/pdns-users (`gpg --clearsign -u netherlabs < announce-3.2-final > announce-3.2-final.signed`)
 1. post on blog - this will also announce to twitter and facebook
