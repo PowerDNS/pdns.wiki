@@ -15,8 +15,8 @@
 1. wait for tarballs and packages to be created
 
 ## Uploading and signing the tarball
-1. (on download1.powerdns.com) Copy the tarball to /releases. e.g. `cp /srv/www/downloads.powerdns.com/autobuilt/recursor/pdns-recursor-4.0.1.tar.bz2 /srv/www/downloads.powerdns.com/releases`
-1. Copy the tarball to your local system for signing (e.g. `rsync download1.powerdns.com:/srv/www/downloads.powerdns.com/releases/pdns-recursor-4.0.1.tar.bz .`)
+1. (on download1.powerdns.com) Copy the tarball to /releases. e.g. `cp /srv/www/downloads.powerdns.com/autobuilt/recursor/dist/pdns-recursor-4.0.1.tar.bz2 /srv/www/downloads.powerdns.com/releases`
+1. Copy the tarball to your local system for signing (e.g. `rsync download1.powerdns.com:/srv/www/downloads.powerdns.com/releases/pdns-recursor-4.0.1.tar.bz2 .`)
 1. Sign the tarball with your gpg key with your powerdns.com address on it. Both `--detach-sign` and `--detach-sign --armor`
 1. Upload the signature files to the right place on `downloads.powerdns.com` (e.g. `rsync *.tar.bz2.* download1.powerdns.com:/srv/www/downloads.powerdns.com/releases/`)
 
@@ -40,7 +40,7 @@
 1. Send out **SIGNED** announcements to pdns-dev/pdns-announce/pdns-users
 1. announce on G+, linkedin - do this for RCs too, to all sites!
 1. update wikipedia and irc topic (for final releases)
-1. `#dns` on freenode update (ask twkm)
+1. `#dns` on freenode update ([send a PR](https://github.com/dns-channel/dns-channel.github.io))
 
 # pre 4.0
 ## Auth
