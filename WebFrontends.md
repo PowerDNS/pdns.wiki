@@ -3,7 +3,7 @@
 | Project | Language | Health |
 | ------- | -------- | -------|
 | [nsedit](https://github.com/tuxis-ie/nsedit) | PHP/JS | Active |
-| [pdnscontrol](https://github.com/PowerDNS/pdnscontrol) | Python/JS | Active |
+| [pdnscontrol](https://github.com/PowerDNS/pdnscontrol) | Python/JS | Latest Commit 2016-03-30 |
 | [PowerDNS-Admin](https://github.com/ngoduykhanh/PowerDNS-Admin) | Python/JS | Active |
 | [PowerDNS-Shell-Wrapper](https://github.com/opensource-expert/powerdns-shell-wrapper)<br>(API based command-line tool) | Shell/Curl/JQ | Active |
 | [yapdnsui](https://github.com/xbgmsharp/yapdnsui) | express.js | Active |
