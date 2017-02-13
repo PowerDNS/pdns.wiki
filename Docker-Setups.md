@@ -1,3 +1,16 @@
+# Docker Slave (with MySQL/MariaDB replication)
+
+[deSEC](https://desec.io/) develops and maintains an open-source docker-compose application at https://github.com/desec-io/desec-slave (MIT license).
+
+The app contains a pdns and a MariaDB container (compatible to MySQL). Zones are retrieved from the database. The MariaDB container is configured to establish a TLS-secured replication connection to retrieve zone changes from another database. When starting up for the first time, the init scripts retrieve a database dump from the replication master, prepare the local database based on it, and start replication.
+
+To set things up, various environment variables need to be configured in a `.env` file (replication master credentials, certificate paths etc., pdns statistics settings, log level, as well as IPv6 network settings). Further information can be found in the README file in the project repository.
+
+For questions, bug reports etc., please open an issue directly with the desec-slave project.
+
+
+# Docker Development Environment
+
 A script can be found [here](https://github.com/benj-zen/pdns_docker_dev), which enables you to build and run powerdns with different backend configurations in a docker container managing all dependencies.
 
 ## Usecase & Benefits
