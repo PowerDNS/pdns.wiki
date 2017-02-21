@@ -13,6 +13,7 @@
 1. Fill in the tag at "revision", check the "is_release"-checkbox (this enables special version name processing)
 1. Hit "Start build"
 1. wait for tarballs and packages to be created
+1. wait for all downstream tests to pass
 
 ## Uploading and signing the tarball
 1. (on download1.powerdns.com) Copy the tarball to /releases. e.g. `cp /srv/www/downloads.powerdns.com/autobuilt/recursor/dist/pdns-recursor-4.0.1.tar.bz2 /srv/www/downloads.powerdns.com/releases`
