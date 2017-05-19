@@ -21,7 +21,7 @@
 1. Sign the tarball with your gpg key with your powerdns.com address on it. Both `--detach-sign` and `--detach-sign --armor`
 1. Upload the signature files to the right place on `downloads.powerdns.com` (e.g. `rsync *.tar.bz2.* download1.powerdns.com:/srv/www/downloads.powerdns.com/releases/`)
 
-## Publishing packages
+## Publishing packages (releases)
 1. (on repo1.powerdns.com, in your homedir) `mkdir rec-401`
 1. (on download1.powerdns.com, use `ssh -A`) `find /srv/www/downloads.powerdns.com/autobuilt/recursor/ -name 'pdns*4.0.1*' -exec rsync --progress {} repo.powerdns.com:rec-401 \;`
 1. (on repo1.powerdns.com) Copy the packages to folders for easy publishing `cd rec-401; /home/pieter/move_pkgs.sh`
@@ -34,6 +34,17 @@
 1. (on repo1.powerdns.com, as `repo`) Publish the Raspbian debs: `reprepro -b /srv/repo/raspbian/ includedeb jessie-rec-40 raspbian/jessie/*.deb`
 
 *Note*: reprepro with a passphrased key is broken at the moment, remove the passphrase from the key before starting and re-add it immediately after.
+
+## Publishing packages (prereleases)
+All on download1.powerdns.com
+1. `mkdir pdns-recursor-4.0.5-rc1`
+1. `cd pdns-recursor-4.0.5-rc1`
+1. `find /srv/www/downloads.powerdns.com/autobuilt/recursor/ -name 'pdns-recursor*4.0.5*rc*' -exec cp {} . \;`
+1. `~pieter/move_pkgs.sh`
+1. `find . -type f -name 'pdns-recursor*4.0.5*rc*' | sort | xargs sha256sum > sha256sums`
+1. Sign the sha256sums file (both `--detach-sign` and `--detach-sign --armor`)
+1. `cd ..`
+1. `mv pdns-recursor-4.0.5-rc1 /srv/www/downloads.powerdns.com/releases/packages`
 
 ## Announce
 1. Post on blog - this will also announce to twitter and facebook
