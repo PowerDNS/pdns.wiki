@@ -16,26 +16,28 @@
 1. wait for all downstream tests to pass
 
 ## Uploading and signing the tarball
-1. (on download1.powerdns.com) Copy the tarball to /releases. e.g. `cp /srv/www/downloads.powerdns.com/autobuilt/recursor/dist/pdns-recursor-4.0.1.tar.bz2 /srv/www/downloads.powerdns.com/releases`
-1. Copy the tarball to your local system for signing (e.g. `rsync download1.powerdns.com:/srv/www/downloads.powerdns.com/releases/pdns-recursor-4.0.1.tar.bz2 .`)
+1. (on download1.powerdns.com) Copy the tarball to /releases. e.g. `cp /srv/www/downloads.powerdns.com/autobuilt/$PRODUCT/$VERSION/$PRODUCT-$VERSION.tar.bz2 /srv/www/downloads.powerdns.com/releases`
+1. Copy the tarball to your local system for signing (e.g. `rsync download1.powerdns.com:/srv/www/downloads.powerdns.com/releases/$PRODUCT-$VERSION.tar.bz2 .`)
 1. Sign the tarball with your gpg key with your powerdns.com address on it. Both `--detach-sign` and `--detach-sign --armor`
 1. Upload the signature files to the right place on `downloads.powerdns.com` (e.g. `rsync *.tar.bz2.* download1.powerdns.com:/srv/www/downloads.powerdns.com/releases/`)
 
 ## Publishing packages (releases)
-1. (on repo1.powerdns.com, in your homedir) `mkdir rec-401`
-1. (on download1.powerdns.com, use `ssh -A`) `find /srv/www/downloads.powerdns.com/autobuilt/recursor/ -name 'pdns*4.0.1*' -exec rsync --progress {} repo.powerdns.com:rec-401 \;`
-1. (on repo1.powerdns.com) Copy the packages to folders for easy publishing `cd rec-401; /home/pieter/move_pkgs.sh`
+1. (on repo1.powerdns.com, in your homedir) `mkdir $PRODUCT-$VERSION`
+1. (on download1.powerdns.com, use `ssh -A`) `rsync --progress /srv/www/downloads.powerdns.com/autobuilt/$PRODUCT/$VERSION/ repo.powerdns.com:$PRODUCT-$VERSION \;`
+1. (on repo1.powerdns.com) Extract all the tarballs with packages: `cd $PRODUCT-$VERSION; /home/pieter/move_pkgs.sh`
 1. (on repo1.powerdns.com) Become the user `repo`: `sudo -u repo -i` and start bash
-1. (on repo1.powerdns.com, as `repo`) Copy the dir from your homedir. `cp ~YOU/rec-401 /srv/repo/upload`
-1. (on repo1.powerdns.com, as `repo`) Publish the CentOS RPMs: `for x in 6 7; do createrepo_wrapper centos $x rec-40 /srv/repo/upload/centos/$x/pdns-*.rpm; done`
-1. (if auth) (on repo1.powerdns.com, as `repo`) Publish the SLES RPMs: `createrepo_wrapper sles 12.1 auth-40 sles/121/pdns-*.rpm`
-1. (on repo1.powerdns.com, as `repo`) Publish the Ubuntu debs: `for x in wily xenial trusty; do reprepro -b /srv/repo/ubuntu/ includedeb $x-rec-40 ubuntu/$x/*.deb ; done`
-1. (on repo1.powerdns.com, as `repo`) Publish the Debian debs: `reprepro -b /srv/repo/debian/ includedeb jessie-rec-40 debian/jessie/*.deb`
-1. (on repo1.powerdns.com, as `repo`) Publish the Raspbian debs: `reprepro -b /srv/repo/raspbian/ includedeb jessie-rec-40 raspbian/jessie/*.deb`
+1. (on repo1.powerdns.com, as `repo`) Copy the dir from your homedir. `cp ~YOU/$PRODUCT-$VERSION /srv/repo/upload`
+1. (on repo1.powerdns.com, as `repo`) Publish the CentOS RPMs: `for x in 6 7; do createrepo_wrapper centos $x $PRODUCT-$VERSION_REPO /srv/repo/upload/$PRODUCT-$VERSION/centos-$x-x86_64/*.rpm; done`
+1. (if auth) (on repo1.powerdns.com, as `repo`) Publish the SLES RPMs: `createrepo_wrapper sles 12.1 auth-40 sles-121-x86_64/*.rpm`
+1. (on repo1.powerdns.com, as `repo`) Publish the Ubuntu debs: `for x in yakkety wily xenial trusty; do reprepro -b /srv/repo/ubuntu/ includedeb $x-$PRODUCT-$VERSION_REPO ubuntu-$x-amd64/*.deb ; done`
+1. (on repo1.powerdns.com, as `repo`) Publish the Debian debs: `for x in stretch jessie; do reprepro -b /srv/repo/debian/ includedeb $x-$PRODUCT-$VERSION_REPO debian-$x-amd64/*.deb; done`
+1. (on repo1.powerdns.com, as `repo`) Publish the Raspbian debs: `reprepro -b /srv/repo/raspbian/ includedeb jessie-$PRODUCT-$VERSION_REPO raspbian-jessie-armhf/*.deb`
 
 *Note*: reprepro with a passphrased key is broken at the moment, remove the passphrase from the key before starting and re-add it immediately after.
 
 ## Publishing packages (prereleases)
+**NOTE** not yet updated!
+
 All on download1.powerdns.com
 1. `mkdir pdns-recursor-4.0.5-rc1`
 1. `cd pdns-recursor-4.0.5-rc1`
