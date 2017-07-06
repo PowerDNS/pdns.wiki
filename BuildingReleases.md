@@ -26,7 +26,7 @@
 1. (on download1.powerdns.com, use `ssh -A`) `rsync -a --progress /srv/www/downloads.powerdns.com/autobuilt/$PRODUCT/$VERSION/ repo.powerdns.com:$PRODUCT-$VERSION \;`
 1. (on repo1.powerdns.com) Extract all the tarballs with packages: `cd $PRODUCT-$VERSION; /home/pieter/move_pkgs.sh`
 1. (on repo1.powerdns.com) Become the user `repo`: `sudo -u repo -i` and start bash
-1. (on repo1.powerdns.com, as `repo`) Copy the dir from your homedir. `cp ~YOU/$PRODUCT-$VERSION /srv/repo/upload`
+1. (on repo1.powerdns.com, as `repo`) Copy the dir from your homedir. `rsync ~YOU/$PRODUCT-$VERSION /srv/repo/upload`
 1. (on repo1.powerdns.com, as `repo`) Publish the CentOS RPMs: `for x in 6 7; do createrepo_wrapper centos $x $PRODUCT-$VERSION_REPO /srv/repo/upload/$PRODUCT-$VERSION/centos-$x-x86_64/*.rpm; done`
 1. (if auth) (on repo1.powerdns.com, as `repo`) Publish the SLES RPMs: `createrepo_wrapper sles 12.1 auth-40 sles-121-x86_64/*.rpm`
 1. (on repo1.powerdns.com, as `repo`) Publish the Ubuntu debs: `for x in yakkety wily xenial trusty; do reprepro -b /srv/repo/ubuntu/ includedeb $x-$PRODUCT-$VERSION_REPO ubuntu-$x-amd64/*.deb ; done`
