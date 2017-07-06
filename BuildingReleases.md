@@ -29,8 +29,8 @@
 1. (on repo1.powerdns.com, as `repo`) Copy the dir from your homedir. `rsync ~YOU/$PRODUCT-$VERSION /srv/repo/upload`
 1. (on repo1.powerdns.com, as `repo`) Publish the CentOS RPMs: `for x in 6 7; do createrepo_wrapper centos $x $PRODUCT-$VERSION_REPO /srv/repo/upload/$PRODUCT-$VERSION/*-centos-$x-x86_64/*.rpm; done`
 1. (if auth) (on repo1.powerdns.com, as `repo`) Publish the SLES RPMs: `createrepo_wrapper sles 12.1 auth-40 sles-121-x86_64/*.rpm`
-1. (on repo1.powerdns.com, as `repo`) Publish the Ubuntu debs: `for x in yakkety wily xenial trusty; do reprepro -b /srv/repo/ubuntu/ includedeb $x-$PRODUCT-$VERSION_REPO ubuntu-$x-amd64/*.deb ; done`
-1. (on repo1.powerdns.com, as `repo`) Publish the Debian debs: `for x in stretch jessie; do reprepro -b /srv/repo/debian/ includedeb $x-$PRODUCT-$VERSION_REPO debian-$x-amd64/*.deb; done`
+1. (on repo1.powerdns.com, as `repo`) Publish the Ubuntu debs: `for x in trusty xenial yakkety zesty; do reprepro -b /srv/repo/ubuntu/ includedeb $x-$PRODUCT-$VERSION_REPO ubuntu-$x-amd64/*.deb ; done`
+1. (on repo1.powerdns.com, as `repo`) Publish the Debian debs: `for x in jessie stretch; do reprepro -b /srv/repo/debian/ includedeb $x-$PRODUCT-$VERSION_REPO debian-$x-amd64/*.deb; done`
 1. (on repo1.powerdns.com, as `repo`) Publish the Raspbian debs: `reprepro -b /srv/repo/raspbian/ includedeb jessie-$PRODUCT-$VERSION_REPO raspbian-jessie-armhf/*.deb`
 
 *Note*: reprepro with a passphrased key is broken at the moment, remove the passphrase from the key before starting and re-add it immediately after.
