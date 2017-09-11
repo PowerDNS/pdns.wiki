@@ -15,12 +15,12 @@
 
 | Project | Language | Health |
 | ------- | -------- | -------|
-| [django-powerdns-manager](http://pypi.python.org/pypi/django-powerdns-manager) | Django | Unknown |
 | [DnsShop](https://github.com/tools4isp/dnsshop/) | PHP/JS | Active, code is since 2011 in production |
 | [NicTool](http://www.nictool.com/) | Perl | Active |
 | [PDNS Manager](https://pdnsmanager.lmitsystems.de/)| PHP | Active |
 | [Poweradmin](https://github.com/poweradmin/poweradmin) | PHP | Active |
 | [atomiadns](https://github.com/atomia/atomiadns/tree/develop/webapp) | JS | Active |
+| [django-powerdns-manager](http://pypi.python.org/pypi/django-powerdns-manager) | Django | Unknown |
 | [PowerDNS on Rails](http://kennethkalmer.github.com/powerdns-on-rails/) | Ruby on Rails | Last Commit 2015-09-30 |
 | [pdns-gui](http://code.google.com/p/pdns-gui/) | PHP | Last Commit 2014-11-18, but apparently in active use |
 | [freshdns](https://github.com/funzoneq/freshdns) | PHP, AJAX | Last Commit 2014-06-13 |
