@@ -15,7 +15,7 @@
 
 | Project | Language | Health |
 | ------- | -------- | -------|
-| [django-powerdns-manager](http://pypi.python.org/pypi/django-powerdns-manager) | Django | Active, Work in progress |
+| [django-powerdns-manager](http://pypi.python.org/pypi/django-powerdns-manager) | Django | Unknown |
 | [DnsShop](https://github.com/tools4isp/dnsshop/) | PHP/JS | Active, code is since 2011 in production |
 | [NicTool](http://www.nictool.com/) | Perl | Active |
 | [PDNS Manager](https://pdnsmanager.lmitsystems.de/)| PHP | Active |
