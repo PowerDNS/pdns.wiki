@@ -144,7 +144,7 @@ DELETE FROM `records` where disabled=1;
 # STEP 6: prepare rr records for import into table records
 DROP TABLE IF EXISTS `temptab`;
 CREATE TABLE IF NOT EXISTS `temptab` AS (SELECT zone,SUBSTR(name,1, LENGTH(name)-1) AS name,type,data,ttl,aux AS prio,UNIX_TIMESTAMP(modified) AS change_date,REPLACE(active,'N','1') AS disabled FROM rr WHERE (SUBSTR(name,-1)='.') AND (data LIKE '%.%' OR type='TXT' OR type='SRV') );
-ALTER TABLE temptab MODIFY data VARCHAR(64000);
+ALTER TABLE `temptab` MODIFY data VARCHAR(64000);
 ALTER TABLE `temptab` CHANGE `type` `type` VARCHAR( 12 ) NULL DEFAULT '''A''';
 ALTER TABLE `temptab` CHANGE `disabled` `disabled` TINYINT( 1 ) NOT NULL DEFAULT '0';
 ALTER TABLE `temptab` CHANGE `prio` `prio` INT( 10 ) UNSIGNED NULL;
