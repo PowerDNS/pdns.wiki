@@ -157,7 +157,7 @@ UPDATE `temptab` SET data=SUBSTR(data,1,LENGTH(data)-1) WHERE SUBSTR(data,-1)='.
 UPDATE `temptab` SET name=SUBSTR(name,2) WHERE SUBSTR(name,1,1)='.';
 UPDATE `temptab` SET prio=null WHERE prio=0 AND `type`!='MX' AND `type`!='SRV';
 # reformat text records
-UPDATE `temptab` SET data=CONCAT('"',data,'"') WHERE (`type`='SRV' OR `type`='TXT') AND  NOT(`data` LIKE '"%' and `data` LIKE '%"');
+UPDATE `temptab` SET data=CONCAT('"',data,'"') WHERE `type`='TXT' AND NOT(`data` LIKE '"%' and `data` LIKE '%"');
 
 # STEP 7: prepare the new spf records
 # you may want to skip this step if you don't want SPF records in the new way RFC4408 (additionally to TXT)
