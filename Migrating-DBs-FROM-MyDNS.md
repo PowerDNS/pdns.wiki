@@ -51,10 +51,10 @@ mydns2powerdns.sql
 
 # STEP 1: make MyDNS tables consistent for migration
 # you should skip this step if you have used the fields in the past
-ALTER IGNORE TABLE `soa` ADD `active` enum('Y','N') NOT NULL DEFAULT 'Y';
-ALTER IGNORE TABLE `rr`  ADD `active` enum('Y','N') NOT NULL DEFAULT 'Y';
-ALTER IGNORE TABLE `soa` ADD `modified` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP;
-ALTER IGNORE TABLE `rr`  ADD `modified` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP;
+ALTER TABLE `soa` ADD `active` enum('Y','N') NOT NULL DEFAULT 'Y';
+ALTER TABLE `rr`  ADD `active` enum('Y','N') NOT NULL DEFAULT 'Y';
+ALTER TABLE `soa` ADD `modified` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP;
+ALTER TABLE `rr`  ADD `modified` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP;
 
 # STEP 2: defines table domains
 # you should skip this step if your tables were created during installation
