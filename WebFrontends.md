@@ -15,6 +15,7 @@
 
 | Project | Language | Health |
 | ------- | -------- | -------|
+| [DjangoPowerDNS](https://github.com/McLive/DjangoPowerDNS) | Django/JS | (Alpha) New, first Commit  Q4/2017 |
 | [DnsShop](https://github.com/tools4isp/dnsshop/) | PHP/JS | Active, code is since 2011 in production |
 | [NicTool](http://www.nictool.com/) | Perl | Active |
 | [PDNS Manager](https://pdnsmanager.lmitsystems.de/)| PHP | Active |
