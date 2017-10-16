@@ -2,6 +2,7 @@
 
 | Project | Language | Health |
 | ------- | -------- | -------|
+| [atomiadns](https://github.com/atomia/atomiadns/tree/develop/webapp) | JS | Outdated |
 | [nsedit](https://github.com/tuxis-ie/nsedit) | PHP/JS | Active |
 | [Opera DNS UI](https://github.com/operasoftware/dns-ui) | PHP/JS | Active |
 | [PowerDNS-Admin](https://github.com/ngoduykhanh/PowerDNS-Admin) | Python/JS | Active |
@@ -20,7 +21,6 @@
 | [NicTool](http://www.nictool.com/) | Perl | Active |
 | [PDNS Manager](https://pdnsmanager.lmitsystems.de/)| PHP | Active |
 | [Poweradmin](https://github.com/poweradmin/poweradmin) | PHP | Active |
-| [atomiadns](https://github.com/atomia/atomiadns/tree/develop/webapp) | JS | Active |
 | [django-powerdns-manager](http://pypi.python.org/pypi/django-powerdns-manager) | Django | Unknown |
 | [PowerDNS on Rails](http://kennethkalmer.github.com/powerdns-on-rails/) | Ruby on Rails | Last Commit 2015-09-30 |
 | [pdns-gui](http://code.google.com/p/pdns-gui/) | PHP | Last Commit 2014-11-18, but apparently in active use |
