@@ -3,8 +3,8 @@ Please consult the documentation at http://doc.powerdns.com/recursor-scripting.h
 Always test your Lua script before deploying it to your live recursors.
 
 Additional examples are part of the PowerDNS sources:
-  * https://github.com/PowerDNS/pdns/blob/master/pdns/powerdns-example-script.lua
-  * https://github.com/PowerDNS/pdns/blob/master/pdns/dns64.lua
+  * https://github.com/PowerDNS/pdns/blob/master/pdns/recursordist/contrib/powerdns-example-script.lua
+  * https://github.com/PowerDNS/pdns/blob/master/pdns/recursordist/contrib/dns64.lua
 
 Feel free to add your own Snipplets - this is a wiki! ;)
 
