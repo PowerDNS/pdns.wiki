@@ -26,7 +26,7 @@
 | [pdns-gui](http://code.google.com/p/pdns-gui/) | PHP | Last Commit 2014-11-18, but apparently in active use |
 | [freshdns](https://github.com/funzoneq/freshdns) | PHP, AJAX | Last Commit 2014-06-13 |
 | [Powerdns Tango](https://github.com/averna-syd/PowerdnsTango) | Perl  | Last Commit 2014-05-21 |
-| [JPower Admin](http://www.nicmus.com/community.html) | Java | Last Release 2014-02-12 |
+| [JPower Admin](http://www.jpoweradmin.ca) | Java | Last Release 2017-12-28 |
 | [pdnsui](https://github.com/leucos/pdnsui) | Ramaze | Last Commit 2014-01-09 |
 | [ZoneAdmin](http://open.megabit.net/index.php?section=pro_home&project=ZoneAdmin) | PHP | Last Release 2013-10-07 |
 | [GNUPanel](http://gnupanel.org/) | PHP | Last Release 2013-07-20 |
