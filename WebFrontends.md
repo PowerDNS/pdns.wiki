@@ -2,7 +2,7 @@
 
 | Project | Language | Health |
 | ------- | -------- | -------|
-| [atomiadns](https://github.com/atomia/atomiadns/tree/develop/webapp) | JS | Latest commit 2017-01-09 |
+| [atomiadns](https://github.com/atomia/atomiadns/tree/develop/webapp) | JS | Latest commit 2017-10-09 |
 | [nsedit](https://github.com/tuxis-ie/nsedit) | PHP/JS | Active |
 | [Opera DNS UI](https://github.com/operasoftware/dns-ui) | PHP/JS | Active |
 | [PowerDNS-Admin](https://github.com/ngoduykhanh/PowerDNS-Admin) | Python/JS | Latest commit 2016-12-30 |
