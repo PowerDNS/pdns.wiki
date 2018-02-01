@@ -2,10 +2,9 @@
 - [Docker Slave (with MySQL replication)](#slave)
 - [Docker Development Environment](#development)
 
----
-
 
 <a name="slave"/>
+
 # Docker Slave (with MySQL replication)
 
 [deSEC](https://desec.io/) develops and maintains an open-source docker-compose application at https://github.com/desec-io/desec-slave (MIT license).
@@ -18,6 +17,7 @@ For questions, bug reports etc., please open an issue directly with the desec-sl
 
 
 <a name="development"/>
+
 # Docker Development Environment
 
 A script can be found [here](https://github.com/benj-zen/pdns_docker_dev), which enables you to build and run powerdns with different backend configurations in a docker container managing all dependencies.
