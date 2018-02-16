@@ -5,6 +5,8 @@
    - To get a list of all the merged PRs since the previous version do:
      - `git log --merges --oneline «previous-version»..«current-version»`
      - example: `git log --merges --oneline rec-4.1.0..master`
+    - Now create the changelog: `./build-scripts/changelog-from-pr.py PR# PR# PR#`
+     - Don't forget to change the XXXX's
 1. Update secpoll zonefile (**do not** forget to update the SOA serial!)
 1. Write draft blogpost
 
@@ -35,13 +37,11 @@
 1. (on repo1.powerdns.com) Become the user `repo`: `sudo -u repo -i` and start bash
 1. (on repo1.powerdns.com, as `repo`) Copy the dir from your homedir. `rsync ~YOU/$PRODUCT-$VERSION /srv/repo/upload`
    - For some reason this never worked for me, so I did: `cp -a $YOU/$PRODUCT-$VERSION /srv/repo/upload/`
-1. (on repo1.powerdns.com, as `repo`) Publish the CentOS RPMs: `for x in 6 7; do createrepo_wrapper centos $x $PRODUCT-$VERSION_REPO /srv/repo/upload/$PRODUCT-$VERSION/*-centos-$x-x86_64/*.rpm; done`
+1. (on repo1.powerdns.com, as `repo`) Publish the CentOS RPMs: `for x in 6 7; do createrepo_wrapper centos $x $PRODUCT-$VERSION_REPO $PRODUCT-VERSION-centos-$x-x86_64/*.rpm; done`
 1. (if auth) (on repo1.powerdns.com, as `repo`) Publish the SLES RPMs: `createrepo_wrapper sles 12.1 auth-40 sles-121-x86_64/*.rpm`
-1. (on repo1.powerdns.com, as `repo`) Publish the Ubuntu debs: `for x in trusty xenial yakkety zesty; do reprepro -b /srv/repo/ubuntu/ includedeb $x-$PRODUCT-$VERSION_REPO ubuntu-$x-amd64/*.deb ; done`
-1. (on repo1.powerdns.com, as `repo`) Publish the Debian debs: `for x in jessie stretch; do reprepro -b /srv/repo/debian/ includedeb $x-$PRODUCT-$VERSION_REPO debian-$x-amd64/*.deb; done`
-1. (on repo1.powerdns.com, as `repo`) Publish the Raspbian debs: `reprepro -b /srv/repo/raspbian/ includedeb jessie-$PRODUCT-$VERSION_REPO raspbian-jessie-armhf/*.deb`
-
-*Note*: reprepro with a passphrased key is broken at the moment, remove the passphrase from the key before starting and re-add it immediately after.
+1. (on repo1.powerdns.com, as `repo`) Publish the Ubuntu debs: `for x in trusty xenial artful; do reprepro -b /srv/repo/ubuntu/ includedeb $x-$PRODUCT-$VERSION_REPO $PRODUCT-$VERSION-ubuntu-$x-amd64/*.deb ; done`
+1. (on repo1.powerdns.com, as `repo`) Publish the Debian debs: `for x in jessie stretch; do reprepro -b /srv/repo/debian/ includedeb $x-$PRODUCT-$VERSION_REPO $PRODUCT-$VERSION-debian-$x-amd64/*.deb; done`
+1. (on repo1.powerdns.com, as `repo`) Publish the Raspbian debs: `reprepro -b /srv/repo/raspbian/ includedeb jessie-$PRODUCT-$VERSION_REPO $PRODUCT-$VERSION-raspbian-jessie-armhf/*.deb`
 
 ## Publishing packages (prereleases)
 **NOTE** not yet updated!
