@@ -16,14 +16,14 @@
 
 | Project | Language | Health |
 | ------- | -------- | -------|
-| [DjangoPowerDNS](https://github.com/McLive/DjangoPowerDNS) | Django/JS | (Alpha) New, first Commit  Q4/2017 |
 | [DnsShop](https://github.com/tools4isp/dnsshop/) | PHP/JS | Active, code is since 2011 in production |
 | [NicTool](http://www.nictool.com/) | Perl | Active |
 | [PDNS Manager](https://pdnsmanager.lmitsystems.de/)| PHP | Active |
 | [Poweradmin](https://github.com/poweradmin/poweradmin) | PHP | Active |
-| [django-powerdns-manager](http://pypi.python.org/pypi/django-powerdns-manager) | Django | Unknown |
+| [DjangoPowerDNS](https://github.com/McLive/DjangoPowerDNS) | Django/JS | Last Commit 2018-01-27 |
+| [django-powerdns-manager](https://github.com/gnotaras/django-powerdns-manager) | Django | Last Commit 2016-03-18 |
 | [PowerDNS on Rails](http://kennethkalmer.github.com/powerdns-on-rails/) | Ruby on Rails | Last Commit 2015-09-30 |
-| [pdns-gui](http://code.google.com/p/pdns-gui/) | PHP | Last Commit 2014-11-18, but apparently in active use |
+| [pdns-gui](http://code.google.com/p/pdns-gui/) | PHP | Last Commit 2014-11-18 |
 | [freshdns](https://github.com/funzoneq/freshdns) | PHP, AJAX | Last Commit 2014-06-13 |
 | [Powerdns Tango](https://github.com/averna-syd/PowerdnsTango) | Perl  | Last Commit 2014-05-21 |
 | [JPower Admin](http://www.jpoweradmin.ca) | Java | Last Release 2017-12-28 |
