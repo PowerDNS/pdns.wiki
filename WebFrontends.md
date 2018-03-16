@@ -41,4 +41,4 @@
 | [TUPA](http://tupa-dns.org/) | PHP, AJAX | Last Release 2006-03-16 |
 | [djdns](http://code.google.com/p/djdns/) | Django | Last Commit in 2009 |
 | [pdns-tools](http://code.google.com/p/pdns-tools/) | Python | Last Commit in 2009 |
-| ~[pdnsfront]~(http://code.google.com/p/pdnsfront/) | PHP | Last Commit in 2008 |
+| [~pdnsfront~](http://code.google.com/p/pdnsfront/) | PHP | Last Commit in 2008 |
