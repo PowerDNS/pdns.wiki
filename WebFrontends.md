@@ -16,11 +16,11 @@
 
 | Project | Language | Health |
 | ------- | -------- | -------|
-| [DnsShop](https://github.com/tools4isp/dnsshop/) | PHP/JS | Active, code is since 2011 in production |
-| [NicTool](http://www.nictool.com/) | Perl | Active |
+| [NicTool](https://github.com/msimerson/NicTool/) | Perl | Active |
 | [PDNS Manager](https://pdnsmanager.lmitsystems.de/)| PHP | Active |
 | [Poweradmin](https://github.com/poweradmin/poweradmin) | PHP | Active |
 | [DjangoPowerDNS](https://github.com/McLive/DjangoPowerDNS) | Django/JS | Last Commit 2018-01-27 |
+| [DnsShop](https://github.com/tools4isp/dnsshop/) | PHP/JS | Last Commit 2017-06-30 |
 | [django-powerdns-manager](https://github.com/gnotaras/django-powerdns-manager) | Django | Last Commit 2016-03-18 |
 | [PowerDNS on Rails](http://kennethkalmer.github.com/powerdns-on-rails/) | Ruby on Rails | Last Commit 2015-09-30 |
 | [pdns-gui](http://code.google.com/p/pdns-gui/) | PHP | Last Commit 2014-11-18 |
