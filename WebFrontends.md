@@ -5,7 +5,7 @@
 | [nsedit](https://github.com/tuxis-ie/nsedit) | PHP/JS | Active |
 | [Opera DNS UI](https://github.com/operasoftware/dns-ui) | PHP/JS | Active |
 | [atomiadns](https://github.com/atomia/atomiadns) | JS | Latest commit 2018-02-06 |
-| [PowerDNS-Admin](https://github.com/ngoduykhanh/PowerDNS-Admin) | Python/JS | Latest commit 2016-12-30 |
+| [PowerDNS-Admin](https://github.com/ngoduykhanh/PowerDNS-Admin) | Python/JS | Active |
 | [PowerDNS-Shell-Wrapper](https://github.com/opensource-expert/powerdns-shell-wrapper)<br>(API based command-line tool) | Shell/Curl/JQ | Latest Commit 2016-11-15 |
 | [pdnscontrol](https://github.com/PowerDNS/pdnscontrol) | Python/JS | Latest Commit 2016-03-30 |
 | [yapdnsui](https://github.com/xbgmsharp/yapdnsui) | express.js | Latest Commit 2016-02-12 |
