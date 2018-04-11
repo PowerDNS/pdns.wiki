@@ -11,6 +11,7 @@
 | [yapdnsui](https://github.com/xbgmsharp/yapdnsui) | express.js | Latest Commit 2016-02-12 |
 | [PoweREST](https://github.com/alexdo/powerest) | React.js | Latest Commit 2015-05-31 |
 | [powr](https://github.com/porjo/powr) | AngularJS | Latest Commit 2015-02-15 |
+| [powerdns-auth-proxy](https://github.com/catalyst/powerdns-auth-proxy)<br>API proxy to add authentication and access control. | Python (Flask) | Active |
 
 # Direct SQL Database Access based
 
