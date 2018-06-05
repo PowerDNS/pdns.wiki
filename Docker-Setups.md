@@ -5,6 +5,8 @@
 - [Docker Slave (with MySQL replication)](#slave)
 - [Docker Development Environment](#development)
 
+> If you'd like to run PowerDNS inside a Kubernetes cluster - see [Kubernetes Deployment](https://github.com/PowerDNS/pdns/wiki/Kubernetes-deployment)
+
 <a name="slave"/>
 
 # Docker Slave (with MySQL replication)
