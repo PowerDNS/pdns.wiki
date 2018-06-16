@@ -38,9 +38,9 @@
 | [DNS Master](http://sourceforge.net/projects/dmsmaster/) | PHP, jQuery | Released 2012-10-09 |
 | [MoxieDNS](http://moxiefoxtrot.com/2009/01/07/powerdns-web-frontend/) | ??? | demo-url & project dead? (2012-05-15) |
 | [GOsa²](https://oss.gonicus.de/labs/gosa) | PHP | Last Release 2012-05-09 |
-| [PDNSOps](https://code.google.com/p/pdnsops/) | PHP | Last Commit 2012-02-12 |
-| [pdns-ror-admin](http://code.google.com/p/pdns-ror-admin/) | Ruby on Rails | First/Last Commit in 2007-06-01 |
-| [~TUPA~](http://tupa-dns.org/) | PHP, AJAX | Last Release 2006-03-16 |
+| [~PDNSOps~](https://code.google.com/p/pdnsops/) | PHP | Last Commit 2012-02-12 |
+| [~pdns-ror-admin~](http://code.google.com/p/pdns-ror-admin/) | Ruby on Rails | Last Commit in 2007-06-01 |
+| [~TUPA~](https://sourceforge.net/projects/tupa/files/) | PHP, AJAX | Last Release 2006-03-16 |
 | [~djdns~](http://code.google.com/p/djdns/) | Django | Last Commit in 2009 |
 | [~pdns-tools~](http://code.google.com/p/pdns-tools/) | Python | Last Commit in 2009 |
 | [~pdnsfront~](http://code.google.com/p/pdnsfront/) | PHP | Last Commit in 2008 |
