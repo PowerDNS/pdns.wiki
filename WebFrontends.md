@@ -18,20 +18,20 @@
 
 | Project | Language | Health |
 | ------- | -------- | -------|
-| [NicTool](https://github.com/msimerson/NicTool/) | Perl | Active |
+| [DjangoPowerDNS](https://github.com/McLive/DjangoPowerDNS) | Django/JS | Last Commit 2018-05-22 |
+| [NicTool](https://github.com/msimerson/NicTool/) | Perl | Last Commit 2018-04-26 |
+| [JPower Admin](https://gitlab.com/jsabev/jpower-admin) | Java | Last Release 2018-01-25 |
 | [Poweradmin](https://github.com/poweradmin/poweradmin) | PHP | Last Commit 2017-12-31 |
-| [PDNS Manager](https://github.com/loewexy/pdnsmanager)| PHP | Last Commit 2017-09-24 |
-| [DjangoPowerDNS](https://github.com/McLive/DjangoPowerDNS) | Django/JS | Last Commit 2018-01-27 |
-| [DnsShop](https://github.com/tools4isp/dnsshop/) | PHP/JS | Last Commit 2017-06-30 |
-| [django-powerdns-manager](https://github.com/gnotaras/django-powerdns-manager) | Django | Last Commit 2016-03-18 |
-| [PowerDNS on Rails](http://kennethkalmer.github.com/powerdns-on-rails/) | Ruby on Rails | Last Commit 2015-09-30 |
-| [pdns-gui](http://code.google.com/p/pdns-gui/) | PHP | Last Commit 2014-11-18 |
-| [freshdns](https://github.com/funzoneq/freshdns) | PHP, AJAX | Last Commit 2014-06-13 |
-| [Powerdns Tango](https://github.com/averna-syd/PowerdnsTango) | Perl  | Last Commit 2014-05-21 |
-| [JPower Admin](http://www.jpoweradmin.ca) | Java | Last Release 2017-12-28 |
-| [pdnsui](https://github.com/leucos/pdnsui) | Ramaze | Last Commit 2014-01-09 |
-| [ZoneAdmin](http://open.megabit.net/index.php?section=pro_home&project=ZoneAdmin) | PHP | Last Release 2013-10-07 |
-| [GNUPanel](http://gnupanel.org/) | PHP | Last Release 2013-07-20 |
+| [~PDNS Manager~](https://github.com/loewexy/pdnsmanager)| PHP | Last Commit 2017-09-24 |
+| [~dnsshop~](https://github.com/tools4isp/dnsshop/) | PHP/JS | Last Commit 2017-06-30 |
+| [~django-powerdns-manager~](https://github.com/gnotaras/django-powerdns-manager) | Django | Last Commit 2016-03-18 |
+| [~PowerDNS on Rails~](https://github.com/kennethkalmer/powerdns-on-rails) | Ruby on Rails | Last Commit 2015-09-30 |
+| [~pdns-gui~](https://code.google.com/archive/p/pdns-gui/) | PHP | Last Commit 2014-12-18 |
+| [~freshdns~](https://github.com/funzoneq/freshdns) | PHP, AJAX | Last Commit 2014-06-13 |
+| [~pdnsui~](https://github.com/leucos/pdnsui) | Ramaze | Last Commit 2014-01-10 |
+| [~ZoneAdmin~](http://open.megabit.net/index.php?section=pro_files&project=ZoneAdmin) | PHP | Last Release 2013-10-07 |
+| [~GNUPanel~](http://wp.geeklab.com.ar/gl/gnupanel/descarga/) | PHP | Last Release 2013-07-20 |
+| [~Powerdns Tango~](https://github.com/asalmela/PowerdnsTango) | Perl  | Last Commit 2013-06-03 |
 | [~powerdns-webinterface~](https://github.com/spacefish/powerdns-webinterface) | PHP | Last Commit 2013-05-14 |
 | [~DNS Master~](https://sourceforge.net/projects/dmsmaster/) | PHP, jQuery | Last Release 2012-10-09 |
 | ~GOsa²~ | PHP | Last Release 2012-05-09 |
