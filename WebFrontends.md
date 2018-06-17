@@ -5,7 +5,7 @@
 | [nsedit](https://github.com/tuxis-ie/nsedit) | PHP/JS | Active |
 | [Opera DNS UI](https://github.com/operasoftware/dns-ui) | PHP/JS | Active |
 | [PowerDNS-Admin](https://github.com/ngoduykhanh/PowerDNS-Admin) | Python/JS | Active |
-| [powerdns-auth-proxy](https://github.com/catalyst/powerdns-auth-proxy)<br>API proxy to add authentication and access control. | Python (Flask) | Active |
+| [powerdns-auth-proxy](https://github.com/catalyst/powerdns-auth-proxy) | Python (Flask) | Active |
 | [atomiadns](https://github.com/atomia/atomiadns) | JS | Latest commit 2018-02-06 |
 | [PowerDNS-Shell-Wrapper](https://github.com/opensource-expert/powerdns-shell-wrapper)<br>(API based command-line tool) | Shell/Curl/JQ | Latest Commit 2016-11-15 |
 | [pdnscontrol](https://github.com/PowerDNS/pdnscontrol) | Python/JS | Latest Commit 2016-03-30 |
