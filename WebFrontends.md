@@ -32,15 +32,15 @@
 | [pdnsui](https://github.com/leucos/pdnsui) | Ramaze | Last Commit 2014-01-09 |
 | [ZoneAdmin](http://open.megabit.net/index.php?section=pro_home&project=ZoneAdmin) | PHP | Last Release 2013-10-07 |
 | [GNUPanel](http://gnupanel.org/) | PHP | Last Release 2013-07-20 |
-| [phpDNSAdmin](http://sourceforge.net/projects/phpdnsadmin/) | PHP | Last Release 2013-05-16 |
-| [powerdns-webinterface](http://code.google.com/p/powerdns-webinterface/) | PHP | Last Commit 2013-05-14 |
-| [PowerDNS Administration](http://sourceforge.net/projects/powerdnsadmin/) | PHP | Last Release 2013-03-22 |
-| [DNS Master](http://sourceforge.net/projects/dmsmaster/) | PHP, jQuery | Released 2012-10-09 |
-| [~MoxieDNS~](http://rtroy.com/powerdns-web-frontend/) | PHP | Last Commit in 2009 |
+| [~powerdns-webinterface~](https://github.com/spacefish/powerdns-webinterface) | PHP | Last Commit 2013-05-14 |
+| [~DNS Master~](https://sourceforge.net/projects/dmsmaster/) | PHP, jQuery | Last Release 2012-10-09 |
 | ~GOsa²~ | PHP | Last Release 2012-05-09 |
-| [~PDNSOps~](https://code.google.com/p/pdnsops/) | PHP | Last Commit 2012-02-12 |
-| [~pdns-ror-admin~](http://code.google.com/p/pdns-ror-admin/) | Ruby on Rails | Last Commit 2007-06-01 |
+| [~PDNSOps~](https://code.google.com/archive/p/pdnsops/) | PHP | Last Commit 2012-02-12 |
+| [~phpDNSAdmin~](https://sourceforge.net/projects/phpdnsadmin/) | PHP | Last Release 2011-03-14 |
+| [~MoxieDNS~](http://rtroy.com/powerdns-web-frontend/) | PHP | Last Commit in 2009 |
+| [~djdns~](https://code.google.com/archive/p/djdns/) | Django | Last Commit in 2009 |
+| [~pdns-tools~](https://code.google.com/archive/p/pdns-tools/) | Python | Last Commit in 2009 |
+| [~pdnsfront~](https://code.google.com/archive/p/pdnsfront/) | PHP | Last Commit in 2008 |
+| [~pdns-ror-admin~](https://code.google.com/archive/p/pdns-ror-admin/) | Ruby on Rails | Last Commit 2007-06-01 |
 | [~TUPA~](https://sourceforge.net/projects/tupa/files/) | PHP, AJAX | Last Release 2006-03-16 |
-| [~djdns~](http://code.google.com/p/djdns/) | Django | Last Commit in 2009 |
-| [~pdns-tools~](http://code.google.com/p/pdns-tools/) | Python | Last Commit in 2009 |
-| [~pdnsfront~](http://code.google.com/p/pdnsfront/) | PHP | Last Commit in 2008 |
+| [~PowerDNS Administration~](https://sourceforge.net/projects/powerdnsadmin/) | PHP | Last Release 2005-03-24 |
