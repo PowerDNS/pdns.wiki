@@ -44,3 +44,7 @@
 | [~pdns-ror-admin~](https://code.google.com/archive/p/pdns-ror-admin/) | Ruby on Rails | Last Commit 2007-06-01 |
 | [~TUPA~](https://sourceforge.net/projects/tupa/files/) | PHP, AJAX | Last Release 2006-03-16 |
 | [~PowerDNS Administration~](https://sourceforge.net/projects/powerdnsadmin/) | PHP | Last Release 2005-03-24 |
+
+# Third party
+
+Please also see the list of [third party integrations](https://github.com/PowerDNS/pdns/wiki/Third-party).
