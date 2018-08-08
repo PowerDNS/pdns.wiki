@@ -15,7 +15,7 @@ PowerDNS Recursor Lua Scripting Examples: [[Lua-Examples-(Recursor)]]
 ---
 Q: Where did powerdns.org go? And where can I find its contents?
 
-A: It was registered by another party after a misunderstanding with our registrar. The contents have moved to  http://wiki.powerdns.com
+A: the old contents of powerdns.org are on this GitHub Wiki now.
 
 ---
 Q: What happened to the CVS repository, what happened to the SVN repository?
