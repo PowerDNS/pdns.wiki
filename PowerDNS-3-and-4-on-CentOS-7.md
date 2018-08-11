@@ -1,2 +1,0 @@
-* [PowerDNS 4 on CentOS 7 workbook in gdoc format](https://docs.google.com/document/d/12ZXzTP7OjaLFoKTi-lQ4xRni7Skxh7hcInziooSdLTU/edit)
-* [Depreciated: PowerDNS 3 on CentOS 7 workbook in gdoc format](https://docs.google.com/document/d/1M5HumfjEj2zfW6MI6I-7cffIO7RKGA6m22Fl48Ic1og/edit#heading=h.ju5d8g5sc96d)
