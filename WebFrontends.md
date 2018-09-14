@@ -2,10 +2,10 @@
 
 | Project | Language | Health |
 | ------- | -------- | -------|
-| [PowerDNS-Admin](https://github.com/ngoduykhanh/PowerDNS-Admin) | Python/JS | Last Commit 2018-06-13 |
-| [Opera DNS UI](https://github.com/operasoftware/dns-ui) | PHP/JS | Last Commit 2018-06-07 |
-| [nsedit](https://github.com/tuxis-ie/nsedit) | PHP/JS | Last Commit 2018-06-05 |
-| [powerdns-auth-proxy](https://github.com/catalyst/powerdns-auth-proxy) | Python (Flask) | Last Commit 2018-04-11 |
+| [PowerDNS-Admin](https://github.com/ngoduykhanh/PowerDNS-Admin) | Python/JS | Last Commit 2018-09-10 |
+| [Opera DNS UI](https://github.com/operasoftware/dns-ui) | PHP/JS | Last Commit 2018-09-04 |
+| [nsedit](https://github.com/tuxis-ie/nsedit) | PHP/JS | Last Commit 2018-08-22 |
+| [powerdns-auth-proxy](https://github.com/catalyst/powerdns-auth-proxy) | Python (Flask) | Last Commit 2018-07-18 |
 | [atomiadns](https://github.com/atomia/atomiadns) | JS | Last Commit 2018-02-06 |
 | [~powerdns-shell-wrapper~](https://github.com/opensource-expert/powerdns-shell-wrapper) | Shell/Curl/JQ | Last Commit 2016-11-15 |
 | [~pdnscontrol~](https://github.com/PowerDNS/pdnscontrol) | Python/JS | Last Commit 2016-03-30 |
@@ -18,8 +18,8 @@
 
 | Project | Language | Health |
 | ------- | -------- | -------|
-| [DjangoPowerDNS](https://github.com/McLive/DjangoPowerDNS) | Django/JS | Last Commit 2018-05-22 |
-| [NicTool](https://github.com/msimerson/NicTool/) | Perl | Last Commit 2018-04-26 |
+| [DjangoPowerDNS](https://github.com/McLive/DjangoPowerDNS) | Django/JS | Last Commit 2018-06-28 |
+| [NicTool](https://github.com/msimerson/NicTool/) | Perl | Last Commit 2018-05-25 |
 | [JPower Admin](https://gitlab.com/jsabev/jpower-admin) | Java | Last Release 2018-01-25 |
 | [Poweradmin](https://github.com/poweradmin/poweradmin) | PHP | Last Commit 2017-12-31 |
 | [~PDNS Manager~](https://github.com/loewexy/pdnsmanager)| PHP | Last Commit 2017-09-24 |
