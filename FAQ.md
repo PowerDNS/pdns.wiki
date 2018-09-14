@@ -76,16 +76,6 @@ Q: I'm on Solaris 7 and AAAA records do not work
 A: Indeed, and this is pretty sad. Either upgrade to Solaris 8 or convince people to write the replacement functions needed to encode AAAA if the host operating system does not offer them.
 
 ---
-Q: I've installed PostgreSQL 7.3 (or later) and it has no libpq++.so
-
-A: As of 7.3, libpq++ has been split out of the main PostgreSQL distribution. See here. It would in fact be a great idea to move the gpgsql backend to the C interface instead of the C++ one. On Debian 'Sid', `libpq++.so` hides in the `libpqpp-dev` package.
-
----
-Q: PowerDNS crashes when I install the pdns-static .deb on Debian SID
-
-A: Indeed. Install the .debs that come with Debian or recompile PowerDNS yourself. If not using MySQL, the crashes will go away if you remove setuid and setgid statements from the configuration.
-
----
 Q: Why don't my slaves act on notifications and transfer my updated zone?
 
 A: Raise the serial number of your zone. In most backends, this is the first number of the SOA contents field. If this number is lower to equal to that on a slave, it will not consider your zone updated.
@@ -118,7 +108,7 @@ A: Check your MySQL timeout, it may be set too low. This can be changed in the m
 ---
 Q: How do I use Zone2SQL to import from bind into PowerDNS?
 
-A: See link:  http://wiki.powerdns.com/trac/wiki/Zone2SQLFAQ
+A: See https://doc.powerdns.com/authoritative/manpages/zone2sql.1.html
 
 ---
 Q: Linux Netfilter says your conntrack table is full?
@@ -129,5 +119,3 @@ A: Thats a common problem with Netfilter Conntracking and DNS Servers, just tune
 Q: Does PowerDNS support splitting of TXT records (multipart or multiline) with the MySQL backend?
 
 A: PowerDNS with the MySQL backend does NOT support this. Simply make the "content" field in your database the appropriate size for the records you require.
-
-Q: Can i run PowerDNS on mesos or docker ?
