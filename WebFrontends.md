@@ -2,8 +2,8 @@
 
 | Project | Language | Health |
 | ------- | -------- | -------|
+| [Opera DNS UI](https://github.com/operasoftware/dns-ui) | PHP/JS | Last Commit 2018-09-16 |
 | [PowerDNS-Admin](https://github.com/ngoduykhanh/PowerDNS-Admin) | Python/JS | Last Commit 2018-09-10 |
-| [Opera DNS UI](https://github.com/operasoftware/dns-ui) | PHP/JS | Last Commit 2018-09-04 |
 | [nsedit](https://github.com/tuxis-ie/nsedit) | PHP/JS | Last Commit 2018-08-22 |
 | [powerdns-auth-proxy](https://github.com/catalyst/powerdns-auth-proxy) | Python (Flask) | Last Commit 2018-07-18 |
 | [atomiadns](https://github.com/atomia/atomiadns) | JS | Last Commit 2018-02-06 |
