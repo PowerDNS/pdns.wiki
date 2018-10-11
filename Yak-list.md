@@ -8,3 +8,4 @@ The yaks are numbered so a PR can easily reference them.. Please use `~bla bla~`
 * recursor and dnsdist rely on symlinks into the 'main' pdns source tree. Travis should check for dangling symlinks. [PR #7028](https://github.com/PowerDNS/pdns/pull/7028)
 * figure out Travis/python/SSL warnings and do something about them
 * generally improve quality of Travis logging output
+* in 49f72da134c234603abc5d270f73ea6191dceeff, we imported timegm from dietlibc, presumably(!) because Solaris does not have it. Figure out if that is still relevant today, otherwise, get rid of it.
