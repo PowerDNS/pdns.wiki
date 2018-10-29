@@ -10,3 +10,4 @@ The yaks are numbered so a PR can easily reference them.. Please use `~bla bla~`
 * generally improve quality of Travis logging output
 * in [49f72da134c234603abc5d270f73ea6191dceeff](https://github.com/PowerDNS/pdns/commit/49f72da134c234603abc5d270f73ea6191dceeff), we imported `timegm` from [dietlibc](https://www.fefe.de/dietlibc/), presumably(!) because Solaris does not have it. Figure out if that is still relevant today, otherwise, get rid of it.
 * in https://dnsdist.org/reference/config.html?highlight=setup, there is a visible `:ref:` (to "Healthcheck") that should be a link
+* document that dnsdist `newServer()` returns the server object
