@@ -14,3 +14,4 @@ The yaks are numbered so a PR can easily reference them.. Please use `~bla bla~`
 * parallelize Travis builds or at least check if this is still applicable (also see [here](https://github.com/PowerDNS/pdns/blob/master/build-scripts/travis.sh#L438-L521))
 * check whether `_blank` is an issue in our code ([targetblank](https://www.jitbit.com/alexblog/256-targetblank---the-most-underestimated-vulnerability-ever/))
 * [LGTM alerts](https://lgtm.com/projects/g/PowerDNS/pdns/alerts/?mode=list)
+* Make sure LGTM only builds the right products on the right branches (i.e. no auth builds on a rec branch)
