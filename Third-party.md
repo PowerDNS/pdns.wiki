@@ -7,5 +7,8 @@ This page lists third party projects that enhance PowerDNS in some way. A listin
    management of multiple DNS and DHCP servers in homogenous or mixed
    environments without the need for disrupting or replacing existing
    network infrastructure.
+ + [PowerDNS DynDNS API](https://github.com/berkutta/powerdns_dyndns) (open source):
+   The PowerDNS DynDNS API is a simple tool to use your existing PowerDNS structure
+   with standard widely available DynDNS clients.
 
 Please also see the separate list of 'pure' [web frontends](https://github.com/PowerDNS/pdns/wiki/WebFrontends).
