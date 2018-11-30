@@ -18,3 +18,4 @@ The yaks are numbered so a PR can easily reference them.. Please use `~bla bla~`
 * We use `unsigned int` and other int types without size identifiers. It would be nice to switch to properly typed integers (like `uint32_t`).
 * Remove all references to GOST (some already done, some in #7187, more to do)
 * pdns-4.1.5.tar.gz accidentally contains `regression-tests/zones/unit.test`, perhaps other undesired files as well. Figure out a way to notice this (a list in git?)
+* some of the Lua examples in the docs, and example *.lua files in the tree, use `print()`, they should use `pdnslog`
