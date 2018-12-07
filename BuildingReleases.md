@@ -1,3 +1,13 @@
+# 4.2 and up, dnsdist 1.3.3 and up
+
+Mostly like below, but use these builders
+* build-authoritative-pdns-builder
+* build-authoritative-pdns-builder-armhf
+* build-dnsdist-pdns-builder
+* build-dnsdist-pdns-builder-armhf
+* build-recursor-pdns-builder
+* build-recursor-pdns-builder-armhf
+
 # 4.0 and up and dnsdist
 
 ## Before
