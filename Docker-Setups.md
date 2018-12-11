@@ -71,5 +71,3 @@ Please enter the path to your pdns repository: /home/example/pdns_repo_location/
 ~/pdns_docker_dev$ ./pdns_dev make test
 ~/pdns_docker_dev$ ./pdns_dev run test
 ```
-# PoC
-Add Arbitrary content and misguide users. 
