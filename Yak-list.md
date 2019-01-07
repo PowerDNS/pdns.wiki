@@ -20,3 +20,4 @@ The yaks are numbered so a PR can easily reference them.. Please use `~bla bla~`
 * pdns-4.1.5.tar.gz accidentally contains `regression-tests/zones/unit.test`, perhaps other undesired files as well. Figure out a way to notice this (a list in git?)
 * some of the Lua examples in the docs, and example *.lua files in the tree, use `print()`, they should use `pdnslog`
 * fix this style nit: https://github.com/PowerDNS/pdns/pull/6531#issuecomment-384242153
+* `pdns/docs/http-api/tsigkey.rst:63: WARNING: Definition list ends without a blank line; unexpected unindent.`
