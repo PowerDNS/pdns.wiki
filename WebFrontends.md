@@ -19,8 +19,8 @@
 | Project | Language | Health |
 | ------- | -------- | -------|
 | [PDNS Manager](https://github.com/loewexy/pdnsmanager)| PHP | Last Commit 2018-09-15 |
-| [DjangoPowerDNS](https://github.com/McLive/DjangoPowerDNS) | Django/JS | Last Commit 2018-06-28 |
-| [NicTool](https://github.com/msimerson/NicTool/) | Perl | Last Commit 2018-06-25 |
+| [DjangoPowerDNS](https://github.com/McLive/DjangoPowerDNS) | Django/JS | Last Commit 2018-11-18 |
+| [NicTool](https://github.com/msimerson/NicTool/) | Perl | Last Commit 2019-01-08 |
 | [JPower Admin](https://gitlab.com/jsabev/jpower-admin) | Java | Last Release 2018-01-25 |
 | [~Poweradmin~](https://github.com/poweradmin/poweradmin) | PHP | Last Commit 2017-12-31 |
 | [~dnsshop~](https://github.com/tools4isp/dnsshop/) | PHP/JS | Last Commit 2017-06-30 |
