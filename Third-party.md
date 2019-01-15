@@ -10,6 +10,6 @@ This page lists third party projects that enhance PowerDNS in some way. A listin
  + [PowerDNS DynDNS API](https://github.com/berkutta/powerdns_dyndns) (open source):
    The PowerDNS DynDNS API is a simple tool to use your existing PowerDNS structure
    with standard widely available DynDNS clients.
- + [PowerGSLB](https://github.com/AlekseyChudov/powergslb) (open source) is a simple DNS based Global Server Load Balancing (GSLB) solution.
+ + [PowerGSLB](https://github.com/AlekseyChudov/powergslb) (open source): Simple DNS based Global Server Load Balancing (GSLB) solution.
 
 Please also see the separate list of 'pure' [web frontends](https://github.com/PowerDNS/pdns/wiki/WebFrontends).
