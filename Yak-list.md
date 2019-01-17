@@ -21,3 +21,4 @@ The yaks are numbered so a PR can easily reference them.. Please use `~bla bla~`
 * some of the Lua examples in the docs, and example *.lua files in the tree, use `print()`, they should use `pdnslog`
 * fix this style nit: https://github.com/PowerDNS/pdns/pull/6531#issuecomment-384242153
 * `pdns/docs/http-api/tsigkey.rst:63: WARNING: Definition list ends without a blank line; unexpected unindent.`
+* decide if we want to do anything (document?) about the `universe` thing in https://mailman.powerdns.com/pipermail/pdns-users/2018-December/025685.html
