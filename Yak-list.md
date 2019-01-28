@@ -23,3 +23,4 @@ The yaks are numbered so a PR can easily reference them.. Please use `~bla bla~`
 * `pdns/docs/http-api/tsigkey.rst:63: WARNING: Definition list ends without a blank line; unexpected unindent.`
 * decide if we want to do anything (document?) about the `universe` thing in https://mailman.powerdns.com/pipermail/pdns-users/2018-December/025685.html
 * `rec_control --version`
+* (Flake8 testing)[https://github.com/PowerDNS/pdns/pull/7350#issuecomment-452421196]
