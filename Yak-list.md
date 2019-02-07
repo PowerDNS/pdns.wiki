@@ -24,3 +24,4 @@ The yaks are numbered so a PR can easily reference them.. Please use `~bla bla~`
 * decide if we want to do anything (document?) about the `universe` thing in https://mailman.powerdns.com/pipermail/pdns-users/2018-December/025685.html
 * `rec_control --version`
 * [Flake8 testing](https://github.com/PowerDNS/pdns/pull/7350#issuecomment-452421196)
+* [ifurlup (Python function, in Preset variables)](https://doc.powerdns.com/authoritative/search.html?q=ifurlup&check_keywords=yes&area=default)
