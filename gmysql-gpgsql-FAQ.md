@@ -1,4 +1,4 @@
-Documentation for the gmysql and gpgsql backends: https://doc.powerdns.com/md/authoritative/backend-generic-mypgsql/
+Documentation for the gmysql and gpgsql backends: https://doc.powerdns.com/authoritative/backends/generic-sql.html
 
 ## FAQ
 
