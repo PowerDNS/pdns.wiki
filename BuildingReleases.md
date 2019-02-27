@@ -16,6 +16,7 @@ Mostly like below, but use these builders
      - `git log --merges --oneline «previous-version»..«current-version»`
      - example: `git log --merges --oneline rec-4.1.0..master`
     - Now create the changelog: `./build-scripts/changelog-from-pr.py PR# PR# PR#`
+     - Or `for PR in (cat ~/merges.txt); echo $PR; ./build-scripts/changelog-from-pr.py --access_token «your GitHub API access token» $PR >> ~/changes.rst ; end` where `merges` has one PR (without the `#` prepended) per line
      - Don't forget to change the XXXX's
 1. Update secpoll zonefile (**do not** forget to update the SOA serial!)
 1. Write draft blogpost
