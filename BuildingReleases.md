@@ -1,5 +1,7 @@
 # 4.2 and up, dnsdist 1.3.3 and up
 
+**Note: compared to 4.1.x and below a build can now take up to 5 or 6 hours!**
+
 Mostly like below, but use these builders
 * build-authoritative-pdns-builder
 * build-authoritative-pdns-builder-armhf
