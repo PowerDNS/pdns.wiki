@@ -119,3 +119,7 @@ A: Thats a common problem with Netfilter Conntracking and DNS Servers, just tune
 Q: Does PowerDNS support splitting of TXT records (multipart or multiline) with the MySQL backend?
 
 A: PowerDNS with the MySQL backend does NOT support this. Simply make the "content" field in your database the appropriate size for the records you require.
+
+Q:I don't know what is the meaning of this module about luabackend.
+I want to make a demand like this，I need the outside world to send an HTTP request to powerdns,and Powerdns can reply the request.I want to implement my requirements through this module，But I really don't know where to learn about this module，For example, I didn't know I needed to write three arguments to the lookup function，So can you tell me what to do?
+Thank you very, very much
