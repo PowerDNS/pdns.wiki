@@ -1,0 +1,3 @@
+I don't know what is the meaning of this module about luabackend.
+I want to make a demand like this，I need the outside world to send an HTTP request to powerdns,and Powerdns can reply the request.I want to implement my requirements through this module，But I really don't know where to learn about this module，For example, I didn't know I needed to write three arguments to the lookup function，So can you tell me what to do？
+Thank you very, very much.
