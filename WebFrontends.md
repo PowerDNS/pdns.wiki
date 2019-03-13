@@ -22,7 +22,7 @@
 | [DjangoPowerDNS](https://github.com/McLive/DjangoPowerDNS) | Django/JS | Last Commit 2018-11-18 |
 | [NicTool](https://github.com/msimerson/NicTool/) | Perl | Last Commit 2019-01-08 |
 | [JPower Admin](https://gitlab.com/jsabev/jpower-admin) | Java | Last Release 2018-01-25 |
-| [~Poweradmin~](https://github.com/poweradmin/poweradmin) | PHP | Last Commit 2017-12-31 |
+| [Poweradmin~](https://github.com/poweradmin/poweradmin) | PHP | Last Commit 2019-02-21 |
 | [~dnsshop~](https://github.com/tools4isp/dnsshop/) | PHP/JS | Last Commit 2017-06-30 |
 | [~django-powerdns-manager~](https://github.com/gnotaras/django-powerdns-manager) | Django | Last Commit 2016-03-18 |
 | [~PowerDNS on Rails~](https://github.com/kennethkalmer/powerdns-on-rails) | Ruby on Rails | Last Commit 2015-09-30 |
