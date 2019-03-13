@@ -14,5 +14,4 @@ A: No, the gmysql backend uses several default queries to provide PowerDNS Serve
 
 Q: Can I specify custom sql queries for the gmysql / gpgsql backend or are those hardcoded?
 
-A: Yes you can override the default queries documented at  http://doc.powerdns.com/generic-mypgsql-backends.html by specifying them as `gmysql-launchname-queryname=` in `pdns.conf`.
-
+A: Yes you can override the default queries by specifying them as `gmysql-launchname-queryname=` in `pdns.conf`. You can find the default queries with `pdns_server --launch=gmysql --config`
