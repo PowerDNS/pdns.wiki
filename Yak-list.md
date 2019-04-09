@@ -29,4 +29,4 @@ The yaks are numbered so a PR can easily reference them.. Please use `~bla bla~`
 * https://doc.powerdns.com/authoritative/backends/oracle.html - the Warning is in the middle of a sentence
 * sdig does not report parser errors. For example, a reply packet (in hex here) `9a0e83830001000000010001023432033235330331353802393807696e2d61646472046172706100000c0001c0170006000100002a1a002a017a046172696e036e65740007646e732d6f7073c1f6783962e60000070800000384000a8c0000002a300000291000000000000000` has a forward label compression reference that is caught by dnsname.cc:130 (`-> 130 	        throw std::range_error("Found a forward reference during label decompression");`) but sdig throws that exception away, somehow
 * `checking for library containing mdb_env_open... no` does not abort auth `./configure`
-* recursor `--enable-unit-tests --enable-ubsan`: testrunner fails to link (`undefined reference to ``typeinfo for RecursorLua4'`) unless you add `SANITIZER_FLAGS='-fno-sanitize=vptr'
+* recursor `--enable-unit-tests --enable-ubsan`: testrunner fails to link (`undefined reference to ``typeinfo for RecursorLua4'`) unless you add `SANITIZER_FLAGS='-fno-sanitize=vptr'`
