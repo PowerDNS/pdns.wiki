@@ -91,4 +91,4 @@ For the Raspberry Pi packages there's a physical RPi in the office. (Docker can 
    - For big releases also send an e-mail to OX Dream Team
 1. announce on G+, linkedin - do this for RCs too, to all sites!
 1. update wikipedia and irc topic (for final releases)
-1. `#dns` on freenode update ([send a PR](https://github.com/dns-channel/dns-channel.github.io))
+1. `#dns` on freenode update ([send a PR](https://github.com/dns-channel/dns-channel.github.io) **and** ping Peter van Dijk)
