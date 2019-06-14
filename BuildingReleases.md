@@ -85,11 +85,11 @@ For the Raspberry Pi packages there's a physical RPi in the office. (Docker can 
 
 ## Announce
 
-1. post on blog - this will also announce to twitter and facebook
+1. post on blog - this will also announce to Twitter and Facebook
 1. send out **SIGNED** announcements to pdns-dev/pdns-announce/pdns-users
    - also to services@open-xchange.com
    - for big releases also send an e-mail to OX Dream Team
-1. announce on G+, linkedin - do this for RCs too, to all sites!
+1. announce on LinkedIn: do this for RCs too
 1. for final releases:
     - if this is a final release, update www.powerdns.com too (`git show dfe82b25d2ffa53ab2ff00c465c4a0bd3aa998b5`)
     - update wikipedia and irc topic (for final releases)
