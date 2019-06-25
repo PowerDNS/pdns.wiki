@@ -91,6 +91,6 @@ For the Raspberry Pi packages there's a physical RPi in the office. (Docker can 
    - for big releases also send an e-mail to OX Dream Team
 1. announce on LinkedIn: do this for RCs too
 1. for final releases:
-    - if this is a final release, update www.powerdns.com too (`git show dfe82b25d2ffa53ab2ff00c465c4a0bd3aa998b5`)
-    - update wikipedia and irc topic (for final releases)
+    - update www.powerdns.com
+    - update wikipedia and IRC topic
     - `#dns` on freenode update ([send a PR](https://github.com/dns-channel/dns-channel.github.io) **and** ping Peter van Dijk)
