@@ -1,1 +1,0 @@
-https://github.com/PowerDNS/pdns.wiki.git
