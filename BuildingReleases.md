@@ -2,7 +2,7 @@
 
 **Note: compared to 4.1.x and below a build can now take up to 5 or 6 hours! (and for Raspbian it's 5 to 6 hours *per* release!)**
 
-Mostly like below, but use these builders
+Mostly like below, but use these buildershttps://github.com/PowerDNS/pdns/stargazers
 * build-authoritative-pdns-builder
 * build-authoritative-pdns-builder-armhf
 * build-dnsdist-pdns-builder
@@ -48,8 +48,7 @@ Mostly like below, but use these builders
 1. (on download1.powerdns.com, use `ssh -A`) `rsync -a --progress /srv/www/downloads.powerdns.com/autobuilt/$PRODUCT/$VERSION/ repo.powerdns.com:$PRODUCT-$VERSION`
 1. (on repo1.powerdns.com) Extract all the tarballs with packages: `cd $PRODUCT-$VERSION; /home/pieter/move_pkgs.sh`
 1. (on repo1.powerdns.com) Become the user `repo`: `sudo -u repo -i` and start bash
-1. (on repo1.powerdns.com, as `repo`) Copy the dir from your homedir. `rsync ~YOU/$PRODUCT-$VERSION /srv/repo/upload`
-   - For some reason this never worked for me, so I did: `cp -a $YOU/$PRODUCT-$VERSION /srv/repo/upload/`
+1. (on repo1.powerdns.com, as `repo`) Copy the dir from your homedir. `rsync -a ~YOU/$PRODUCT-$VERSION /srv/repo/upload`
 1. (on repo1.powerdns.com, as `repo`) Publish the CentOS RPMs: `for x in 6 7; do createrepo_wrapper centos $x $PRODUCT-$VERSION_REPO $PRODUCT-VERSION-centos-$x-x86_64/*.rpm; done`
 1. (if auth < 4.2) (on repo1.powerdns.com, as `repo`) Publish the SLES RPMs: `createrepo_wrapper sles 12.1 auth-40 sles-121-x86_64/*.rpm`
 1. (on repo1.powerdns.com, as `repo`) Publish the Ubuntu debs: `for x in trusty xenial bionic; do reprepro -b /srv/repo/ubuntu/ includedeb $x-$PRODUCT-$VERSION_REPO $PRODUCT-$VERSION-ubuntu-$x-amd64/*.deb ; done`
