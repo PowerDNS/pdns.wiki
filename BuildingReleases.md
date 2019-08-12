@@ -45,7 +45,7 @@ Mostly like below, but use these builders
 
 ## Publishing packages (releases)
 1. (on repo1.powerdns.com, in your homedir) `mkdir $PRODUCT-$VERSION`
-1. (on download1.powerdns.com, use `ssh -A`) `rsync -a --progress /srv/www/downloads.powerdns.com/autobuilt/$PRODUCT/$VERSION/ repo.powerdns.com:$PRODUCT-$VERSION \;`
+1. (on download1.powerdns.com, use `ssh -A`) `rsync -a --progress /srv/www/downloads.powerdns.com/autobuilt/$PRODUCT/$VERSION/ repo.powerdns.com:$PRODUCT-$VERSION`
 1. (on repo1.powerdns.com) Extract all the tarballs with packages: `cd $PRODUCT-$VERSION; /home/pieter/move_pkgs.sh`
 1. (on repo1.powerdns.com) Become the user `repo`: `sudo -u repo -i` and start bash
 1. (on repo1.powerdns.com, as `repo`) Copy the dir from your homedir. `rsync ~YOU/$PRODUCT-$VERSION /srv/repo/upload`
