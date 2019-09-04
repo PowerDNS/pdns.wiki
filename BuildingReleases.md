@@ -27,7 +27,7 @@ Mostly like below, but use these builders
 1. Tag the commit `git tag -a dnsdist-X.Y.Z` (tag prereleases as `dnsdist-X.Y.Z-{alpha,beta,rc}`)
    - Do a `git tag -n` to see what the previous messages look like and make a similar one
    - Tag the commit **before** the changelog and secpoll update, otherwise users will get a secpoll upgrade notice while there's no release available yet
-1. Push the tag with `git push --tags`
+1. Push the tag with `git push <remote> <tagname>`
 1. Login to the webinterface at `builder.powerdns.com`
 1. "Builds >> Builders >> create-dnsdist-tar-bz2"
 1. (top right) "force-create-dnsdist-tar-bz2"
