@@ -1,3 +1,5 @@
+**Warning - these are all outdated and will probably not work with 4.x**
+
 Please consult the documentation at https://doc.powerdns.com/recursor/lua-scripting/index.html before deploying any of those Lua Scripts and be warned that should you do any blocking operations in these Scripts your queries will also block indefinitely and thus any scripting errors may render your recursive nameservice broken.
 
 Always test your Lua script before deploying it to your live recursors.
