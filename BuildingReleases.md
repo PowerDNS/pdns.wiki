@@ -49,7 +49,7 @@ Mostly like below, but use these builders
 1. (on repo1.powerdns.com) Extract all the tarballs with packages: `cd $PRODUCT-$VERSION; /home/pieter/move_pkgs.sh`
 1. (on repo1.powerdns.com) Become the user `repo`: `sudo -u repo -i` and start bash
 1. (on repo1.powerdns.com, as `repo`) Copy the dir from your homedir. `rsync -a ~YOU/$PRODUCT-$VERSION /srv/repo/upload`
-1. (on repo1.powerdns.com, as `repo`) Publish the CentOS RPMs: `for x in 6 7; do createrepo_wrapper centos $x $PRODUCT-$VERSION_REPO $PRODUCT-VERSION-centos-$x-x86_64/*.rpm; done`
+1. (on repo1.powerdns.com, as `repo`) Publish the CentOS RPMs: `for x in 6 7 8; do createrepo_wrapper centos $x $PRODUCT-$VERSION_REPO $PRODUCT-VERSION-centos-$x-x86_64/*.rpm; done`
 1. (if auth < 4.2) (on repo1.powerdns.com, as `repo`) Publish the SLES RPMs: `createrepo_wrapper sles 12.1 auth-40 sles-121-x86_64/*.rpm`
 1. (on repo1.powerdns.com, as `repo`) Publish the Ubuntu debs: `for x in trusty xenial bionic; do reprepro -b /srv/repo/ubuntu/ --ignore=extension includedeb $x-$PRODUCT-$VERSION_REPO $PRODUCT-$VERSION-ubuntu-$x-amd64/*.deb ; done`
 1. (on repo1.powerdns.com, as `repo`) Publish the Debian debs: `for x in jessie stretch; do reprepro -b /srv/repo/debian/ --ignore=extension includedeb $x-$PRODUCT-$VERSION_REPO $PRODUCT-$VERSION-debian-$x-amd64/*.deb; done`
