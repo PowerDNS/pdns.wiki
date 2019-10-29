@@ -12,7 +12,7 @@ Mostly like below, but use these builders
 
 # 4.0 and up and dnsdist
 
-## Before
+## Before (write but do not merge yet!)
 1. Write changelogs
    - To get a list of all the merged PRs since the previous version do:
      - `git log --merges --oneline «previous-version»..«current-version»`
@@ -69,6 +69,12 @@ All on download1.powerdns.com
 1. `mv pdns-recursor-4.0.5-rc1 /srv/www/downloads.powerdns.com/releases/packages`
 
 ## Testing
+Before testing, merge the changelog and secpoll PR, so that the test packages see the right
+secpoll DNS records.
+
+### Secpoll
+
+1. `dig @pdns-public-ns1.powerdns.com TXT $PRODUCT-$VERSION.security-status.secpoll.powerdns.com +norec +short`
 
 ### Packages
 
@@ -77,10 +83,6 @@ All on download1.powerdns.com
 1. Follow instructions on https://repo.powerdns.com/
 
 For the Raspberry Pi packages there's a physical RPi in the office. (Docker can be tried but never worked for me.)
-
-### Secpoll
-
-1. `dig @pdns-public-ns1.powerdns.com TXT $PRODUCT-$VERSION.security-status.secpoll.powerdns.com +norec +short`
 
 ## Announce
 
