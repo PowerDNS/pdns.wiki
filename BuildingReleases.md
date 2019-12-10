@@ -24,7 +24,7 @@ Mostly like below, but use these builders
 1. Write draft blogpost
 
 ## Building the tarballs and packages
-1. Tag the commit `git tag -a dnsdist-X.Y.Z` (tag prereleases as `dnsdist-X.Y.Z-{alpha,beta,rc}`)
+1. Tag the commit `git tag -s -a dnsdist-X.Y.Z` (tag prereleases as `dnsdist-X.Y.Z-{alpha,beta,rc}`)
    - Do a `git tag -n` to see what the previous messages look like and make a similar one
    - Tag, build and publish the release **before** merging the changelog and secpoll update, otherwise users will get a secpoll upgrade notice while there's no release available yet
 1. Push the tag with `git push <remote> <tagname>`
