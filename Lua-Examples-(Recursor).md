@@ -213,3 +213,22 @@ function preresolve ( requestorip, domain, qtype )
         end
 end
 ```
+
+## Custom Response for a specific NXDOMAIN query
+
+Sometimes, we need to create a custom dns response for a Non-Existent Domain
+
+```lua
+domainame = "test.example.org"
+response  = "192.168.1.10"
+
+function nxdomain(dq)
+    if dq.qname:equal(domainame) then
+        dq.rcode=0 -- make it a normal answer
+        dq:addAnswer(pdns.A, response)
+        dq.variable = true -- disable packet cache
+        return true
+    end
+    return false
+end
+```
