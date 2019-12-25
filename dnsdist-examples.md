@@ -19,3 +19,48 @@ addAction(HTTPPathRegexRule("ads"), PoolAction("ads"))
 -- fwd queries to:
 newServer({address="127.0.0.1:5353"})
 ```
+
+## Create a dynamic wildcard DNS 
+
+a full working example is [here](https://github.com/ebal/ipname/blob/master/dnsdist.conf).
+
+This lua code will resolve any domain name with an IP in it's hostname to it's IP. If no IP match, then dnsdist will response with client's IP address (whatismyip). 
+
+```lua
+
+-- Import  LuaJIT - FFI Library
+local ffi = require("ffi")
+
+-- Declare inet_pton
+ffi.cdef[[
+  int inet_pton(int af, const char *src, void *dst);
+]]
+
+-- Family IPv4
+local AF_INET = 2
+local inet = ffi.new("unsigned int [1]")
+
+function luarule(dq)
+
+  -- replace dash with dot
+  ip = string.gsub(dq.qname:toString(), "-", ".")
+  -- get only digits
+  ip = string.match(ip, "%d+%.%d+%.%d+%.%d+")
+
+  -- if not matched, print whatismyip
+  if ip == nil then
+    return DNSAction.Spoof, dq.remoteaddr:tostring()
+  end
+
+  -- Validate IPv4
+  if ffi.C.inet_pton(AF_INET, ip , inet) == 1 then
+    return DNSAction.Spoof, ip
+  else
+    return DNSAction.Spoof, dq.remoteaddr:tostring()
+  end
+
+end
+
+addAction(AllRule(), LuaAction(luarule))
+
+```
