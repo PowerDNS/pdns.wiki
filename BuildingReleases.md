@@ -25,7 +25,7 @@ Mostly like below, but use these builders
 
 ## Building the tarballs and packages
 1. After the last commit to be included, wait for the corresponding build to succeed before tagging, to avoid having to create a new tag if an error slipped in after all.
-1. Tag the commit `git tag -s -a dnsdist-X.Y.Z` (tag prereleases as `dnsdist-X.Y.Z-{alpha,beta,rc}`)
+1. Tag the commit `git tag -s -a dnsdist-X.Y.Z` (tag prereleases as `dnsdist-X.Y.Z-{alpha,beta,rc}N`)
    - Do a `git tag -n` to see what the previous messages look like and make a similar one
    - Tag, build and publish the release **before** merging the changelog and secpoll update, otherwise users will get a secpoll upgrade notice while there's no release available yet
 1. Push the tag with `git push <remote> <tagname>`
