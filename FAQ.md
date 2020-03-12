@@ -1,4 +1,4 @@
-NOTE: some parts of this FAQ are extremely outdated. Please refer to our documentation at https://doc.powerdns.com.js/ for up to date information
+NOTE: some parts of this FAQ are extremely outdated. Please refer to our documentation at https://doc.powerdns.com/ for up to date information
 
 Here you can find the answer to some of the most frequently asked questions about PowerDNS. If you have a question not answered by this page you can add your question at the bottom of this page.
 
