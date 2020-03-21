@@ -1,0 +1,12 @@
+# NetBSD
+
+Install `mozilla-rootcerts` so that git clone from https works.
+
+Also install: `autoconf automake bison boost boost-headers flex git gmake lmdb lua53 pkg-config ragel`
+
+dnsdist: `configure: dnsdist configured with:  'LIBEDIT_CFLAGS=-I/usr/include' 'LIBEDIT_LIBS=-ledit' '--with-boost=/usr/pkg'`
+
+auth: `--with-boost=/usr/pkg' '--with-modules=bind gsqlite3 lmdb' '--with-dynmodules=' '--with-lmdb=/usr/pkg`
+
+use gmake.
+
