@@ -1,6 +1,6 @@
 # NetBSD
 
-Install `mozilla-rootcerts` so that git clone from https works.
+Install `mozilla-rootcerts` so that git clone from https works. Install `pkgin` because it is nice. If downloading things does not work, try `route delete -inet6 default`.
 
 Also install: `autoconf automake bison boost boost-headers flex git gmake lmdb lua53 pkg-config ragel`
 
