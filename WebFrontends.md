@@ -2,7 +2,7 @@
 
 | Project | Language | Health |
 | ------- | -------- | -------|
-| [PowerDNS-Admin](https://github.com/ngoduykhanh/PowerDNS-Admin) | Python/JS | Last Commit 2019-01-09 |
+| [PowerDNS-Admin](https://github.com/ngoduykhanh/PowerDNS-Admin) | Python/JS | Last Commit 2020-05-01 |
 | [PowerDNS-WebUI](https://github.com/james-stevens/powerdns-webui) | 100% JS | Last Commit 2020-02-12 |
 | [Opera DNS UI](https://github.com/operasoftware/dns-ui) | PHP/JS | Last Commit 2020-01-26 |
 | [nsedit](https://github.com/tuxis-ie/nsedit) | PHP/JS | Last Commit 2020-01-22 |
