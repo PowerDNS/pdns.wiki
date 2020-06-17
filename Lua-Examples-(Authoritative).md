@@ -9,7 +9,7 @@ Always test your Lua script before deploying it to your live authoritative serve
 
 Feel free to add your own Snipplets - this is a wiki! ;)
 
-## Access control for RFC2136 dynamic updates
+## updatepolicy: Access control for RFC2136 dynamic updates
 
 What is achieved with this script? It strictly limits RFC2136 dynamic updates to a single record based on TSIG key authentication. The idea is to use a unique TSIG key name as identifier to allow updating only the record with the same name as the key, and in a specific zone. Specific use case is to secure the Let's Encrypt DNS-01 challenge if you do not trust your individual hosts so much to hand them over full control over a zone but only want to allow them updates on a specific TXT record.
 
