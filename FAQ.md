@@ -78,7 +78,7 @@ A: Indeed, and this is pretty sad. Either upgrade to Solaris 8 or convince peopl
 ---
 Q: Why don't my slaves act on notifications and transfer my updated zone?
 
-A: Raise the serial number of your zone. In most backends, this is the first number of the SOA contents field. If this number is lower to equal to that on a slave, it will not consider your zone updated.
+A: Raise the serial number of your zone. In most backends, this is the first number of the SOA contents field. If this number is lower or equal to that on a slave, it will not consider your zone updated.
 
 ---
 Q: Master or Slave support is not working, PowerDNS is not picking up changes
