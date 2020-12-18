@@ -7,7 +7,7 @@
 | [Opera DNS UI](https://github.com/operasoftware/dns-ui) | PHP/JS | Last Commit 2020-04-07 |
 | [nsedit](https://github.com/tuxis-ie/nsedit) | PHP/JS | Last Commit 2020-01-22 |
 | [powerdns-auth-proxy](https://github.com/catalyst/powerdns-auth-proxy) | Python (Flask) | Last Commit 2018-07-18 |
-| [atomiadns](https://github.com/atomia/atomiadns) | JS | Last Commit 2018-02-06 |
+| [atomiadns](https://github.com/atomia/atomiadns) | JS | Last Commit 2020-12-03 |
 | [~powerdns-shell-wrapper~](https://github.com/opensource-expert/powerdns-shell-wrapper) | Shell/Curl/JQ | Last Commit 2016-11-15 |
 | [~pdnscontrol~](https://github.com/PowerDNS/pdnscontrol) | Python/JS | Last Commit 2016-03-30 |
 | [~yapdnsui~](https://github.com/xbgmsharp/yapdnsui) | express.js | Last Commit 2016-02-12 |
