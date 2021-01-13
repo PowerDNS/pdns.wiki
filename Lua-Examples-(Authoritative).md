@@ -82,5 +82,5 @@ If you cannot use ALIAS records because you depend on the DNSSEC live signing fe
 ```zone
 example.com     3600 IN LUA   A ";local r=resolve('www.' .. qname:toString(), pdns.A) local t={} for _,v in ipairs(r) do table.insert(t, v:toString()) end return t"
 example.com     3600 IN LUA   AAAA ";local r=resolve('www.' .. qname:toString(), pdns.AAAA) local t={} for _,v in ipairs(r) do table.insert(t, v:toString()) end return t"
-www.example.com 3600 IN CNAME some.target.tld
+www.example.com 3600 IN CNAME example.com
 ```
