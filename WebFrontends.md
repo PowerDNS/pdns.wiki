@@ -13,7 +13,7 @@
 | [~yapdnsui~](https://github.com/xbgmsharp/yapdnsui) | express.js | Last Commit 2016-02-12 |
 | [~Powerest~](https://github.com/alexdo/powerest) | React.js | Last Commit 2015-05-31 |
 | [~Powr~](https://github.com/porjo/powr) | AngularJS | Last Commit 2015-02-15 |
-| [PowerDNS Manager](https://github.com/vbeskrovny/PDNS-Manager) | PHP/HTML/JS | Last Commit 2021-02-04 |
+| [PowerDNS Manager](https://github.com/vbeskrovny/PDNS-Manager) | PHP/HTML/JS | Last Commit 2021-02-08 |
 
 
 
