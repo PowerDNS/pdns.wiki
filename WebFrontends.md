@@ -3,7 +3,9 @@
 | Project | Language | Health |
 | ------- | -------- | -------|
 | [PowerDNS-Admin](https://github.com/ngoduykhanh/PowerDNS-Admin) | Python/JS | Last Commit 2021-03-27 |
+| [PowerDNS Manager](https://github.com/vbeskrovny/PDNS-Manager) | PHP/HTML/JS | Last Commit 2021-02-09 |
 | [PowerDNS-WebUI](https://github.com/james-stevens/powerdns-webui) | 100% JS | Last Commit 2020-12-06 |
+| [dino](https://github.com/Uberspace/dino) | Python | Last Commit 2020-05-18 |
 | [Opera DNS UI](https://github.com/operasoftware/dns-ui) | PHP/JS | Last Commit 2020-04-07 |
 | [nsedit](https://github.com/tuxis-ie/nsedit) | PHP/JS | Last Commit 2020-01-22 |
 | [powerdns-auth-proxy](https://github.com/catalyst/powerdns-auth-proxy) | Python (Flask) | Last Commit 2020-06-10 |
@@ -13,7 +15,6 @@
 | [~yapdnsui~](https://github.com/xbgmsharp/yapdnsui) | express.js | Last Commit 2016-02-12 |
 | [~Powerest~](https://github.com/alexdo/powerest) | React.js | Last Commit 2015-05-31 |
 | [~Powr~](https://github.com/porjo/powr) | AngularJS | Last Commit 2015-02-15 |
-| [PowerDNS Manager](https://github.com/vbeskrovny/PDNS-Manager) | PHP/HTML/JS | Last Commit 2021-02-09 |
 
 
 
@@ -21,7 +22,7 @@
 
 | Project | Language | Health |
 | ------- | -------- | -------|
-| [PDNS Manager](https://github.com/loewexy/pdnsmanager)| PHP | Last Commit 2018-09-15 |
+| [PDNS Manager](https://github.com/loewexy/pdnsmanager)| PHP | Last Commit 2021-01-02 |
 | [DjangoPowerDNS](https://github.com/McLive/DjangoPowerDNS) | Django/JS | Last Commit 2018-11-18 |
 | [NicTool](https://github.com/msimerson/NicTool/) | Perl | Last Commit 2019-01-08 |
 | [JPower Admin](https://gitlab.com/jsabev/jpower-admin) | Java | Last Release 2018-01-25 |
