@@ -1,1 +1,0 @@
-* [How to configure SSL for the PowerDNS api using Nginx](https://dnssec-script.com/configuring-ssl-for-powerdns-api/)
