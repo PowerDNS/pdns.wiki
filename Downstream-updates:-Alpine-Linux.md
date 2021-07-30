@@ -13,7 +13,7 @@ $ docker run -ti --rm -v $(pwd)/aports:/aports alpine:edge
 
 ```
 / # apk add alpine-sdk sudo
-/ # adduser -u 1000 peter
+/ # adduser -D -u 1000 peter
 / # addgroup peter abuild
 / # echo 'peter ALL=(ALL) NOPASSWD: ALL' >> /etc/sudoers
 / # su - peter
