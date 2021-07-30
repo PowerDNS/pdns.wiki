@@ -84,7 +84,7 @@ $ git diff
 [...]
 $ git checkout -b pdns-4.5.1
 $ git commit -am 'community/pdns: upgrade to 4.5.1'
-$ git push -u habbie pdns-4.5.1
+$ git push -u habbie HEAD
 [...]
 remote: To create a merge request for pdns-4.5.1, visit:
 remote:   https://gitlab.alpinelinux.org/Habbie/aports/-/merge_requests/new?merge_request%5Bsource_branch%5D=pdns-4.5.1
