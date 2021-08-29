@@ -1,5 +1,3 @@
-# CNAME: Conflicts with pre-existing RRset
-
 You can get this under two conditions:
 1. You’re trying to add a `CNAME` record for `your-domain-name.com`
 2. You’re trying to add a `CNAME` record for `something.your-domain-name.com`
