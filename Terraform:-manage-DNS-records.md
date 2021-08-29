@@ -1,6 +1,6 @@
 How to manage DNS records with dynamic updates and [terraform](https://registry.terraform.io/providers/hashicorp/dns/latest/docs) with your authoritative server.
 
-## Requirements.
+## Requirements
 
 Enable DNS update to your pdns.conf
 
