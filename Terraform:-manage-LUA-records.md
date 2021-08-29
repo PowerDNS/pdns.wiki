@@ -1,6 +1,6 @@
 How to manage LUA records with dynamic updates and [terraform](https://registry.terraform.io/providers/dmachard/powerdns-gslb/latest/docs) with your authoritative server.
 
-## Requirements.
+## Requirements
 
 Enable LUA records and DNS update to your pdns.conf
 
