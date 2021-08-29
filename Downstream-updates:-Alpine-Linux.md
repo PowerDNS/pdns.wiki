@@ -1,13 +1,13 @@
 Useful reference: https://wiki.alpinelinux.org/wiki/Creating_an_Alpine_package
 
-# outside docker
+# Outside docker
 
 ```
 $ git clone git@gitlab.alpinelinux.org:alpine/aports.git
 $ docker run -ti --rm -v $(pwd)/aports:/aports alpine:edge
 ```
 
-# inside docker
+# Inside docker
 
 (for adduser, match your outside UID)
 
