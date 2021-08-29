@@ -10,7 +10,7 @@ Additional examples are part of the PowerDNS sources:
 
 Feel free to add your own Snipplets - this is a wiki! ;)
 
-## the.time
+## time.example.com
 
 Wraps your nameservers local time in a TXT record.
 
