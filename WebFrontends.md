@@ -28,6 +28,7 @@
 | [JPower Admin](https://gitlab.com/jsabev/jpower-admin) | Java | Last Release 2018-01-25 |
 | [Poweradmin](https://github.com/poweradmin/poweradmin) | PHP | Last Commit 2019-02-21 |
 | [OUTRAGEdns](https://github.com/Westie/OUTRAGEdns) | PHP | Last Commit 2019-03-26 |
+| [dnsshop (new version)](https://tools4isp.com/dns-management.html) | PHP/JS | Last Commit 2017-06-30 |
 | [~dnsshop~](https://github.com/tools4isp/dnsshop/) | PHP/JS | Last Commit 2017-06-30 |
 | [~django-powerdns-manager~](https://github.com/gnotaras/django-powerdns-manager) | Django | Last Commit 2016-03-18 |
 | [~PowerDNS on Rails~](https://github.com/kennethkalmer/powerdns-on-rails) | Ruby on Rails | Last Commit 2015-09-30 |
