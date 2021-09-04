@@ -16,4 +16,9 @@ This page lists third party projects that enhance PowerDNS in some way. A listin
 
    Simple DNS based Global Server Load Balancing (GSLB) solution.
 
+ + [PowerDNS Records Exporter](https://github.com/dmachard/python-pdns-exporter) (open source):
+
+   Tool to export PowerDNS records database in several ways (bind zone format, metrics for prometheus)
+
+
 Please also see the separate list of 'pure' [web frontends](https://github.com/PowerDNS/pdns/wiki/WebFrontends).
