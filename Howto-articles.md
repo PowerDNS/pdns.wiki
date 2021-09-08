@@ -1,1 +1,2 @@
 * [How to configure SSL for the PowerDNS api using Nginx](https://dnssec-script.com/configuring-ssl-for-powerdns-api/)
+* [How to configure TLS for the PowerDNS dnsdist API and outgoing dnstap stream using stunnel](https://gist.github.com/dmachard/9c252e91ea842fa8b730e30bcba080ae)
