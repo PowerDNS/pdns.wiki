@@ -6,7 +6,7 @@
 | [PowerDNS Manager](https://github.com/vbeskrovny/PDNS-Manager) | PHP/HTML/JS | Last Commit 2021-02-09 |
 | [PowerDNS-WebUI](https://github.com/james-stevens/powerdns-webui) | 100% HTML/CSS/JS | Last Commit 2021-10-12 |
 | [dino](https://github.com/Uberspace/dino) | Python | Last Commit 2020-05-18 |
-| [Opera DNS UI](https://github.com/operasoftware/dns-ui) | PHP/JS | Last Commit 2020-04-07 |
+| [Opera DNS UI](https://github.com/operasoftware/dns-ui) | PHP/JS | Last Commit 2021-07-15 |
 | [nsedit](https://github.com/tuxis-ie/nsedit) | PHP/JS | Last Commit 2020-01-22 |
 | [powerdns-auth-proxy](https://github.com/catalyst/powerdns-auth-proxy) | Python (Flask) | Last Commit 2020-06-10 |
 | [atomiadns](https://github.com/atomia/atomiadns) | Perl/JS | Last Commit 2020-12-03 |
