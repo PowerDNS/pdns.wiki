@@ -2,14 +2,14 @@
 
 | Project | Language | Health |
 | ------- | -------- | -------|
-| [PowerDNS-Admin](https://github.com/ngoduykhanh/PowerDNS-Admin) | Python/JS | Last Commit 2021-03-27 |
-| [PowerDNS Manager](https://github.com/vbeskrovny/PDNS-Manager) | PHP/HTML/JS | Last Commit 2021-02-09 |
+| [PowerDNS-Admin](https://github.com/ngoduykhanh/PowerDNS-Admin) | Python/JS | Last Commit 2021-12-25 |
+| [PowerDNS Manager](https://github.com/vbeskrovny/PDNS-Manager) | PHP/HTML/JS | Last Commit 2021-03-08 |
 | [PowerDNS-WebUI](https://github.com/james-stevens/powerdns-webui) | 100% HTML/CSS/JS | Last Commit 2021-10-12 |
-| [dino](https://github.com/Uberspace/dino) | Python | Last Commit 2020-05-18 |
-| [Opera DNS UI](https://github.com/operasoftware/dns-ui) | PHP/JS | Last Commit 2021-07-15 |
-| [nsedit](https://github.com/tuxis-ie/nsedit) | PHP/JS | Last Commit 2020-01-22 |
+| [dino](https://github.com/Uberspace/dino) | Python | Last Commit 2021-11-11 |
+| [Opera DNS UI](https://github.com/operasoftware/dns-ui) | PHP/JS | Last Commit 2021-11-23 |
+| [nsedit](https://github.com/tuxis-ie/nsedit) | PHP/JS | Last Commit 2020-12-23 |
 | [powerdns-auth-proxy](https://github.com/catalyst/powerdns-auth-proxy) | Python (Flask) | Last Commit 2020-06-10 |
-| [atomiadns](https://github.com/atomia/atomiadns) | Perl/JS | Last Commit 2020-12-03 |
+| [atomiadns](https://github.com/atomia/atomiadns) | Perl/JS | Last Commit 2021-12-08 |
 | [~powerdns-shell-wrapper~](https://github.com/opensource-expert/powerdns-shell-wrapper) | Shell/Curl/JQ | Last Commit 2016-11-15 |
 | [~pdnscontrol~](https://github.com/PowerDNS/pdnscontrol) | Python/JS | Last Commit 2016-03-30 |
 | [~yapdnsui~](https://github.com/xbgmsharp/yapdnsui) | express.js | Last Commit 2016-02-12 |
