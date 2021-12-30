@@ -25,7 +25,7 @@
 | [PDNS Manager](https://github.com/loewexy/pdnsmanager)| PHP | Last Commit 2021-01-02 |
 | [DjangoPowerDNS](https://github.com/McLive/DjangoPowerDNS) | Django/JS | Last Commit 2018-11-18 |
 | [NicTool](https://github.com/msimerson/NicTool/) | Perl | Last Commit 2021-10-24 |
-| [JPower Admin](https://gitlab.com/jsabev/jpower-admin) | Java | Last Release 2010-03-20 |
+| [JPower Admin](https://gitlab.com/jsabev/jpower-admin) | Java | Last Release 2019-03-20 |
 | [Poweradmin](https://github.com/poweradmin/poweradmin) | PHP | Last Commit 2021-12-29 |
 | [OUTRAGEdns](https://github.com/Westie/OUTRAGEdns) | PHP | Last Commit 2019-03-26 |
 | [dnsshop](https://github.com/tools4isp/dnsshop/) | PHP/JS | Last Commit 2020-03-11 |
