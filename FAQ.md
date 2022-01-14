@@ -63,7 +63,7 @@ Q: Which backend should I use? There are so many!
 
 A: If you have no external constraints, the Generic MySQL (gmysql) and Generic PostgreSQL (gpgsql) ones are probably the most used and complete. By all means do not use the non-generic MySQL backend, which is deprecated and only available for older installations.
 
-The Oracle backend also has happy users. The BIND backend is pretty capable too in fact, but many prefer a relational database.
+The BIND backend is pretty capable, but many prefer a relational database.
 
 ---
 Q: I'm trying to build from Git but I get lots of weird errors!
