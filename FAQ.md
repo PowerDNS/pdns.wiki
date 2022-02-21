@@ -119,6 +119,3 @@ A: Thats a common problem with Netfilter Conntracking and DNS Servers, just tune
 Q: Does PowerDNS support splitting of TXT records (multipart or multiline) with the MySQL backend?
 
 A: PowerDNS with the MySQL backend does NOT support this. Simply make the "content" field in your database the appropriate size for the records you require.
-
----
-Q: How to configuration PowerDNS as a DNS forwarder in DNS Server?
