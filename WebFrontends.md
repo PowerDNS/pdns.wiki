@@ -4,7 +4,7 @@
 | ------- | -------- | -------|
 | [PowerDNS-Admin](https://github.com/ngoduykhanh/PowerDNS-Admin) | Python/JS | Last Commit 2021-12-25 |
 | [PowerDNS Manager](https://github.com/vbeskrovny/PDNS-Manager) | PHP/HTML/JS | Last Commit 2021-03-08 |
-| [PowerDNS-WebUI](https://github.com/james-stevens/powerdns-webui) | 100% HTML/CSS/JS | Last Commit 2022-05-30 |
+| [PowerDNS-WebUI](https://github.com/james-stevens/powerdns-webui) | HTML/CSS/JS, one page | Last Commit 2022-06-16 |
 | [dino](https://github.com/Uberspace/dino) | Python | Last Commit 2021-11-11 |
 | [Opera DNS UI](https://github.com/operasoftware/dns-ui) | PHP/JS | Last Commit 2021-11-23 |
 | [nsedit](https://github.com/tuxis-ie/nsedit) | PHP/JS | Last Commit 2020-12-23 |
