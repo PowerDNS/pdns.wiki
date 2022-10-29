@@ -26,8 +26,8 @@
 | [DjangoPowerDNS](https://github.com/McLive/DjangoPowerDNS) | Django/JS | Last Commit 2019-11-24 |
 | [NicTool](https://github.com/msimerson/NicTool/) | Perl | Last Commit 2022-06-21 |
 | [JPower Admin](https://gitlab.com/jsabev/jpower-admin) | Java | Last Release 2019-03-20 |
-| [Poweradmin](https://github.com/poweradmin/poweradmin) | PHP | Last Commit 2022-04-05 |
-| [OUTRAGEdns](https://github.com/Westie/OUTRAGEdns) | PHP | Last Commit 2019-03-26 |
+| [Poweradmin](https://github.com/poweradmin/poweradmin) | PHP | Last Commit 2022-10-29 |
+| [OUTRAGEdns](https://github.com/Westie/OUTRAGEdns) | PHP | Last Commit 2019-03-27 |
 | [dnsshop](https://github.com/tools4isp/dnsshop/) | PHP/JS | Last Commit 2020-03-11 |
 | [~django-powerdns-manager~](https://github.com/gnotaras/django-powerdns-manager) | Django | Last Commit 2016-03-18 |
 | [~PowerDNS on Rails~](https://github.com/kennethkalmer/powerdns-on-rails) | Ruby on Rails | Last Commit 2015-09-30 |
