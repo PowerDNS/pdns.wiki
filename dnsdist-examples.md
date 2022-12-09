@@ -24,7 +24,7 @@ newServer({address="127.0.0.1:5353"})
 
 a full working example is [here](https://github.com/ebal/ipname/blob/master/dnsdist.conf).
 
-This lua code will resolve any domain name with an IP in it's hostname to it's IP. If no IP match, then dnsdist will response with client's IP address (whatismyip). 
+This lua code will resolve any domain name with an IP in its hostname to its IP. If no IP matches, then dnsdist will response with client's IP address (whatismyip). 
 
 ```lua
 
