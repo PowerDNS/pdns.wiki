@@ -64,3 +64,24 @@ end
 addAction(AllRule(), LuaAction(luarule))
 
 ```
+
+
+## Flush dnsdist cache for domain when a NOTIFY arrives
+
+Flush all records for a specific zone from dnsdist cache when a NOTIFY packet arrives, also log. Useful if dnsdist used in front of an authoritative server.
+
+```lua
+-- flush cache for domain, then continue processing
+local function onNotifyFlush(dq)
+        pdnslog("NOTIFY received, flushing cache for "..dq.qname:toString())
+        getPool("my_pool"):getCache():expungeByName(dq.qname, DNSQType.ANY, true)
+        return DNSAction.None
+end
+```
+
+
+Send Notify packets to function
+```lua
+-- Flush local cache for zones, then continue processing
+addAction(OpcodeRule(DNSOpcode.Notify), LuaAction(onNotifyFlush))
+```
