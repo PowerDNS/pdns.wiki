@@ -1,5 +1,7 @@
 # PowerDNS API based
 
+* Note: These are strongly preferred, at least when using DNSSEC, because they should ensure the correctness of the NSEC or NSEC3 chains of the signed zones as nodes are added or removed.
+
 | Project | Language | Health |
 | ------- | -------- | -------|
 | [PowerDNS-Admin](https://github.com/ngoduykhanh/PowerDNS-Admin) | Python/JS | Last Commit 2022-10-14 |
@@ -19,6 +21,8 @@
 
 
 # Direct SQL Database Access based
+
+* Note: These are strongly discouraged, at least when using DNSSEC, because they may fail to ensure the correctness of the NSEC or NSEC3 chains of the signed zones as nodes are added or removed. This is observed in practice, and can break email delivery to the affected domains when the sending system supports DANE. 
 
 | Project | Language | Health |
 | ------- | -------- | -------|
