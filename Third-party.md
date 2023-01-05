@@ -20,5 +20,12 @@ This page lists third party projects that enhance PowerDNS in some way. A listin
 
    Tool to export PowerDNS records database in several ways (bind zone format, metrics for prometheus)
 
+ + [PyRar - EPP Domain Name Registrar System](https://github.com/james-stevens/pyrar) (open source):
+
+   Open source Domain Name Registrar System with integrated PowerDNS for hosting/editing/maintaining client domain's DNS, inc DNSSEC.
+   Currently (Jan-2023) this project is still being developed, but is close to complete & has a live demo.
+   It consists of a Python rest/ai & processing engine with a JS front-end.
+
+   It can also act as a simple Domain Name Registry and supports back-end plug-ins for adding other domain name registry systems, e.g. blockchain.
 
 Please also see the separate list of 'pure' [web frontends](https://github.com/PowerDNS/pdns/wiki/WebFrontends).
