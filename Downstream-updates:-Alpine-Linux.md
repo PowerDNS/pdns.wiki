@@ -22,7 +22,11 @@ $ docker run -ti --rm -v $(pwd)/aports:/aports alpine:edge
 ~ $ abuild-keygen -a -i
 ```
 
+The commands above could be stored in a reusable setup script.
+
 now, edit aports/community/pdns/APKBUILD (or similar for recursor or dnsdist). Update the version number at the top, and reset `pkgrel` to `0`.
+
+OR: instead of editing the file, doing a build, etc., run `abump pdns-4.8.0` in `/aports/community/pdns` inside your Docker container. This will bump the version, update hashes, attempt a build, and then even `git commit` for you (so make sure to create your new branch first).
 
 Continuing inside docker:
 ```
