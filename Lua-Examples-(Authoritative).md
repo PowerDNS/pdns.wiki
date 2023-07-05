@@ -11,27 +11,6 @@ Always test your Lua script before deploying it to your live authoritative serve
 
 Feel free to add your own Snipplets - this is a wiki! ;)
 
-## The basics:
-
-* Hello world:
-```
-test.example.org  60      IN      LUA     TXT ";pdnslog('Hello world'); return 'Hello world TXT record'"
-```
-* Debugging the inputs and outputs of a function:
-```
-test2.example.org 60      IN      LUA     A ";pdnslog('bestwho=' .. (bestwho:toString()) .. ' countryCode=' .. countryCode() .. ' latlon=' .. latlon()); local vpn=pickclosest({'11.11.11.11','22.22.22.22','33.33.33.33'}); pdnslog('vpn=' .. vpn); return vpn"
-```
-* Creating an object, generating a debug trace, converting an object to a string:
-```
-test3.example.org 60      IN      LUA     TXT ";local x=newDN('wtest4.int.netskrt.org');pdnslog(debug.traceback());return x:toString()"
-```
-Note: The default log level is 5, but 6 is required to see errors in LUA records:
-```
-loglevel=6
-log-dns-details=yes
-log-dns-queries=yes
-```
-
 ## updatepolicy: Access control for RFC2136 dynamic updates
 
 What is achieved with this script? It strictly limits RFC2136 dynamic updates to a single record based on TSIG key authentication. The idea is to use a unique TSIG key name as identifier to allow updating only the record with the same name as the key, and in a specific zone. Specific use case is to secure the Let's Encrypt DNS-01 challenge if you do not trust your individual hosts so much to hand them over full control over a zone but only want to allow them updating a specific TXT record.
