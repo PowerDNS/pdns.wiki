@@ -39,7 +39,7 @@ loglevel=6
 log-dns-details=yes
 log-dns-queries=yes
 ```
-Note2: See the appropriate Lua manual for the version of Lua linked to pdns_server (`ldd /usr/sbin/pdns_server | grep libluajit`): 
+Note2: See the appropriate Lua manual for the version of Lua linked to pdns_server (`ldd /usr/sbin/pdns_server | grep liblua`): 
 * [Lua 5.1 manual](https://www.lua.org/manual/5.1/manual.html) 
 * [Lua 5.4 manual](https://www.lua.org/manual/5.4/manual.html)
 
