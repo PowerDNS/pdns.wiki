@@ -42,3 +42,5 @@ log-dns-queries=yes
 Note2: See the appropriate Lua manual for the version of Lua linked to pdns_server (`ldd /usr/sbin/pdns_server | grep libluajit`): 
 * [Lua 5.1 manual](https://www.lua.org/manual/5.1/manual.html) 
 * [Lua 5.4 manual](https://www.lua.org/manual/5.4/manual.html)
+
+Note3: PowerDNS uses the Lua JIT library, which has additional backported features described [here](https://luajit.org/extensions.html)
