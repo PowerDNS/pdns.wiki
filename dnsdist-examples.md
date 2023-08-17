@@ -4,8 +4,8 @@
 
 This [repository](https://github.com/dmachard/lua-dnsdist-config-examples) contains several configurations examples with focus on
 - DNS security
-- traffic logging
-- traffic routing rules 
+- Traffic logging
+- Traffic routing rules 
 
 ## Filter DNS queries based on DoH endpoint
 
