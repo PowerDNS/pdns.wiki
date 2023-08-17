@@ -1,5 +1,12 @@
 **wiki page with dnsdist examples**
 
+## Configuration examples for DNSdist PowerDNS
+
+This [repository](https://github.com/dmachard/lua-dnsdist-config-examples) contains several configurations examples with focus on
+- DNS security
+- traffic logging
+- traffic routing rules 
+
 ## Filter DNS queries based on DoH endpoint
 
 In the below example, we support two **DoH** local Endpoints and we want to send their traffic to two different PowerDNS instances. Using [HTTPPathRegexRule](https://dnsdist.org/rules-actions.html?highlight=httppathregexrule#HTTPPathRegexRule) we can match them we a specific pool.
