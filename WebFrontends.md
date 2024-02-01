@@ -10,8 +10,8 @@
 | [dino](https://github.com/Uberspace/dino) | Python | Last Commit 2022-08-16 |
 | [Opera DNS UI](https://github.com/operasoftware/dns-ui) | PHP/JS | Last Commit 2022-08-30 |
 | [nsedit](https://github.com/tuxis-ie/nsedit) | PHP/JS | Last Commit 2020-12-23 |
-| [powerdns-auth-proxy](https://github.com/catalyst/powerdns-auth-proxy) | Python (Flask) | Last Commit 2020-06-10 |
-| [powerdns-api-proxy](https://github.com/akquinet/powerdns-api-proxy) | Python (Flask) | Last Commit 2023-11-10 |
+| [powerdns-auth-proxy](https://github.com/catalyst/powerdns-auth-proxy) | Python (Flask), API only | Last Commit 2020-06-10 |
+| [powerdns-api-proxy](https://github.com/akquinet/powerdns-api-proxy) | Python (fastapi), API only | Last Commit 2023-11-10 |
 | [atomiadns](https://github.com/atomia/atomiadns) | Perl/JS | Last Commit 2022-10-26 |
 | [~powerdns-shell-wrapper~](https://github.com/opensource-expert/powerdns-shell-wrapper) | Shell/Curl/JQ | Last Commit 2016-11-15 |
 | [~pdnscontrol~](https://github.com/PowerDNS/pdnscontrol) | Python/JS | Last Commit 2016-03-30 |
