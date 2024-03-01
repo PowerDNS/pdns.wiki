@@ -4,7 +4,7 @@
 
 | Project | Language | Health |
 | ------- | -------- | -------|
-| [PowerDNS-Admin](https://github.com/ngoduykhanh/PowerDNS-Admin) | Python/JS | Last Commit 2022-10-14 |
+| [PowerDNS-Admin](https://github.com/PowerDNS-Admin/PowerDNS-Admin) | Python/JS | Last Commit 2024-01-31 |
 | [PowerDNS Manager](https://github.com/vbeskrovny/PDNS-Manager) | PHP/HTML/JS | Last Commit 2021-03-08 |
 | [PowerDNS-WebUI](https://github.com/james-stevens/powerdns-webui) | HTML/CSS/JS, one page | Last Commit 2022-11-22 |
 | [dino](https://github.com/Uberspace/dino) | Python | Last Commit 2022-08-16 |
