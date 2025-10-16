@@ -28,4 +28,8 @@ This page lists third party projects that enhance PowerDNS in some way. A listin
 
    It can also act as a simple Domain Name Registry and supports back-end plug-ins for adding other domain name registry systems, e.g. blockchain.
 
+ + [PowerDNS-cli](https://github.com/IamLunchbox/powerdns-cli) (open source):
+    PowerDNS-cli is a CLI application interacting with the API of an PowerDNS authoriative nameserver. 
+It is written in python and offers support for all API functions and has additional functionalities, like importing files or output in either human-readable or JSON format. 
+
 Please also see the separate list of 'pure' [web frontends](https://github.com/PowerDNS/pdns/wiki/WebFrontends).
