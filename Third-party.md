@@ -32,4 +32,7 @@ This page lists third party projects that enhance PowerDNS in some way. A listin
     PowerDNS-cli is a CLI application interacting with the API of an PowerDNS authoriative nameserver. 
 It is written in python and offers support for all API functions and has additional functionalities, like importing files or output in either human-readable or JSON format. 
 
+ + [homeassistant_dnsdist](https://github.com/renaudallard/homeassistant_dnsdist):
+     This custom integration allows Home Assistant to connect to one or more [PowerDNS dnsdist >= 2.0.0] servers through the REST API.
+
 Please also see the separate list of 'pure' [web frontends](https://github.com/PowerDNS/pdns/wiki/WebFrontends).
