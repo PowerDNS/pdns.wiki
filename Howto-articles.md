@@ -1,3 +1,3 @@
-* [How to configure SSL for the PowerDNS api using Nginx](https://www.paulhermans.eu/configuring-ssl-for-powerdns-api/)
+* [How to configure SSL for the PowerDNS api using Nginx](https://github.com/PowerDNS/pdns/wiki/How-to-configure-SSL-for-the-PowerDNS-api-using-Nginx)
 * [How to configure TLS for the PowerDNS dnsdist API and outgoing dnstap stream using stunnel](https://dmachard.github.io/posts/0005-powerdns-dnsdist-api-tls/)
 * [How to run PowerDNS dnsdist in a Docker Container with custom configuration file](https://dmachard.github.io/posts/0010-powerdns-dnsdist-docker/)
