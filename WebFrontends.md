@@ -5,9 +5,11 @@
 | Project | Language |
 | ------- | -------- |
 | [PowerDNS-Admin](https://github.com/PowerDNS-Admin/PowerDNS-Admin) | Python/JS |
+| [PowerDNS-AuthAdmin](https://github.com/PowerDNS-AuthAdmin/powerdns-authadmin) | Python/JS |
 | [PowerDNS Manager](https://github.com/vbeskrovny/PDNS-Manager) | PHP/HTML/JS |
 | [PowerDNS-WebUI](https://github.com/james-stevens/powerdns-webui) | HTML/CSS/JS, one page |
 | [dino](https://github.com/Uberspace/dino) | Python |
+| [dnsmin](https://github.com/dnsmin) | Python/JS  |
 | [Opera DNS UI](https://github.com/operasoftware/dns-ui) | PHP/JS |
 | [nsedit](https://github.com/tuxis-ie/nsedit) | PHP/JS |
 | [powerdns-auth-proxy](https://github.com/catalyst/powerdns-auth-proxy) | Python (Flask), API only |
