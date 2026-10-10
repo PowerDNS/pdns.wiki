@@ -12,6 +12,7 @@
 | [dnsmin](https://github.com/dnsmin) | Python/JS  |
 | [Opera DNS UI](https://github.com/operasoftware/dns-ui) | PHP/JS |
 | [nsedit](https://github.com/tuxis-ie/nsedit) | PHP/JS |
+| [Poweradmin](https://github.com/poweradmin/poweradmin) | PHP, API or SQL backend |
 | [powerdns-auth-proxy](https://github.com/catalyst/powerdns-auth-proxy) | Python (Flask), API only |
 | [powerdns-api-proxy](https://github.com/akquinet/powerdns-api-proxy) | Python (fastapi), API only |
 | [atomiadns](https://github.com/atomia/atomiadns) | Perl/JS |
@@ -33,7 +34,7 @@
 | [DjangoPowerDNS](https://github.com/McLive/DjangoPowerDNS) | Django/JS |
 | [NicTool](https://github.com/msimerson/NicTool/) | Perl |
 | [JPower Admin](https://gitlab.com/jsabev/jpower-admin) | Java |
-| [Poweradmin](https://github.com/poweradmin/poweradmin) | PHP |
+| [Poweradmin](https://github.com/poweradmin/poweradmin) | PHP, also API backend |
 | [OUTRAGEdns](https://github.com/Westie/OUTRAGEdns) | PHP |
 | [dnsshop](https://github.com/tools4isp/dnsshop/) | PHP/JS |
 | [~django-powerdns-manager~](https://github.com/gnotaras/django-powerdns-manager) | Django |
